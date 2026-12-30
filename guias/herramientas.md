@@ -25,6 +25,7 @@ Usa el cargador único del [README](../README.md) o la [plantilla autónoma](../
 | [Task Observer](https://github.com/rebelytics/one-skill-to-rule-them-all) | Aprender de correcciones y proponer mejoras duraderas de skills y flujos. | Opcional: plugin en un proyecto de prueba, tras examinar su código. |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Piloto para comprimir logs/JSON y resultados voluminosos; ahorro por medir. | CLI/MCP local en entorno aislado, no en producción; sin pasar credenciales ni tráfico real por un proxy, ni comprimir diffs de seguridad o pruebas decisivas. |
 | [AgentShield](https://github.com/affaan-m/agentshield) | Auditoría puntual de configuración de agentes, hooks, MCP y permisos; no sustituye tests ni seguridad de aplicación. | Evaluar escáner local en solo lectura, versión fijada; sin autofix ni análisis remoto. |
+| [Consensus](https://consensus.app/home/mcp/) | Investigación académica focalizada: localizar estudios, contrastar resultados, seguir citas y extraer evidencia con referencias verificables. No sustituye el análisis crítico. | Plugin oficial en ChatGPT y conector MCP en Claude (`https://mcp.consensus.app/mcp`); solo conexión autorizada, plan incluido y gasto adicional desactivado. |
 | [MarkItDown](opcional/markitdown.md) | Conversión local a Markdown para análisis documental. | Python y extras mínimos, cuando haga falta. |
 | [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Preparar PDF, OCR, separar/unir/comprimir o redactar copias. Complementa MarkItDown. | Edición gratuita en entorno privado autorizado; no servicio público ni obligatorio. |
 
@@ -39,6 +40,14 @@ Ninguna es obligatoria: elige la mínima para el problema y no instales sin auto
 ## Extracción documental opcional
 
 Para convertir PDF, Office o HTML a texto, [MarkItDown](opcional/markitdown.md): en local, sin servicios facturables y verificando contra el original.
+
+## Investigación científica opcional (Consensus)
+
+- Usar únicamente cuando ayude materialmente a comprobar evidencia académica. Antes de buscar, delimitar población, intervención, comparador, desenlace y tipo de estudio; reutilizar resultados, DOI/PMID y bibliografía ya verificados. Priorizar fuentes primarias y APIs oficiales gratuitas (p. ej., PubMed/NCBI) y no repetir una investigación completa por cambiar de herramienta.
+- Comprobar `get_usage` o el panel de uso antes de cada lote; la cuota de Consensus se comparte entre web, API y clientes MCP. El plan gratuito ofrece acceso limitado. No activar uso adicional, suscripciones, API de pago ni conexiones nuevas sin autorización del propietario; parar al alcanzar el límite o si no se puede comprobar el coste. No duplicar búsquedas en Claude y ChatGPT.
+- Seleccionar búsquedas pequeñas y filtros de diseño/fecha; usar hilos de investigación o extracción de tablas solo cuando estén justificados, dentro de cuota y alcance. Verificar el artículo concreto antes de citar (título, autores, año, DOI/PMID, fuente y disponibilidad); distinguir resultados de metadatos, calidad, aplicabilidad, incertidumbre y limitaciones. Un artículo citado por otro o un resumen de IA no equivale a validación de la afirmación ni a recomendación clínica.
+- No transferir datos personales, privados o sensibles, archivos inéditos ni credenciales al MCP; utilizar preguntas despersonalizadas. No guardar, compartir ni modificar colecciones o ejecutar acciones externas sin autorización específica.
+- Documentación oficial: [Claude](https://help.consensus.app/en/articles/13694300-how-to-use-consensus-in-claude) · [ChatGPT](https://help.consensus.app/en/articles/10059020-consensus-in-chatgpt) · [MCP](https://docs.consensus.app/consensus-mcp).
 
 ## Costes de infraestructura
 
