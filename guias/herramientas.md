@@ -35,6 +35,7 @@ Usa el cargador único del [README](../README.md) o la [plantilla autónoma](../
 | [Android Skills](https://github.com/android/skills) | Guía selectiva Android nativo/híbrido: insets, teclado, accesibilidad, pruebas; sin migración a Compose. | Marketplace oficial, solo skills compatibles. [Piloto](opcional/diseno-android.md). |
 | [Google Stitch](https://stitch.withgoogle.com/) | Maqueta visual y sistema de diseño previo; no sustituye código ni pruebas. | Web opcional; MCP solo autorizado, cuota y seguridad verificadas. [Piloto](opcional/diseno-android.md). |
 | [Blender + acabado con IA](opcional/ilustracion-tecnica.md) | Estructura 3D, contactos y auditoría de ilustraciones complejas. | Opcional; recursos/modelos autorizados, sin instalaciones ni gasto automáticos. |
+| [Rembg, ComfyUI-RMBG y Adobe](opcional/edicion-fotografica.md) | Máscara y composición de fondo sin regenerar personas. | Opcional; procesamiento local preferente; conector externo solo autorizado. |
 
 Ninguna es obligatoria: elige la mínima para el problema y no instales sin autorización. Instalación, pilotos y herramientas aplazadas o descartadas: [archivo de pilotos](../docs/archivo/herramientas-pilotos.md). Procedimientos opcionales: [arquitectura y diseño](opcional/arquitectura-diseno.md).
 
