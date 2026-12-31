@@ -30,11 +30,11 @@ Aplica estas reglas en el proyecto autorizado; él aporta requisitos y estado. B
 ## Herramientas y créditos externos
 - En cada tarea, informa proactivamente de herramientas (plugins, extensiones, repos, bibliotecas, APIs) que aporten una mejora material, sobre todo ante bloqueo o tarea compleja, verificando compatibilidad, permisos, seguridad, licencia/mantenimiento y coste; primero las gratuitas disponibles. No repitas recomendaciones sin cambios.
 - Web: API oficial, acceso directo y búsqueda nativa antes que servicios con créditos. Descarga una vez y procesa en local autorizado; OCR solo si hace falta.
-- Verifica cuotas y costes reales, sin duplicar consumo; informa lo verificable. [Detalle](https://github.com/Casiusxp/Instrucciones-IA-Publica/blob/main/guias/consultas-web.md), si hay acceso; las reglas anteriores son autónomas.
+- Verifica cuotas y costes reales, sin duplicar consumo; informa lo verificable. [Detalle](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/guias/consultas-web.md), si hay acceso; las reglas anteriores son autónomas.
 
 ## Cierre
 - Estado de cada tarea: su issue/PR, sin secretos ni datos personales. PROJECT_STATE.md (~100 líneas): solo lo integrado y el checkpoint vigente; archiva con enlaces y no borres notas ajenas.
 - Checkpoint en un bloque: objetivo; rama/PR/HEAD; cambios; pruebas; pendientes; siguiente actuación. Va en la issue/PR; sin ella o al integrar, en PROJECT_STATE.md; sin permiso de escritura, en la respuesta.
 - Informa en español, técnico y directo: cambios/hallazgos, pruebas reales, limitaciones y próxima tarea; sin volcar logs ni archivos.
 
-[Procedimientos opcionales](https://github.com/Casiusxp/Instrucciones-IA-Publica), si hacen falta.
+[Procedimientos opcionales](https://github.com/Casiusxp/efficient-ai-workflows), si hacen falta.

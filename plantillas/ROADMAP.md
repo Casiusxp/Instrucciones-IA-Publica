@@ -18,4 +18,4 @@ Vincular al diagrama editable si existe. Exportar a imagen y versionarla en la m
 Adaptar etapas a cada proyecto. Fechas y porcentajes solo si medidos o expresamente etiquetados como estimaciones. Separar lo implementado de lo validado y de lo publicado; no confundir versión de código con versión desplegada. Identificar decisiones pendientes y funcionalidades aplazadas. Actualizar documento/diagrama al superar un hito o aprobar cambio de alcance y enlazarlo desde PROJECT_STATE.md; nunca usar un roadmap como autorización para actuar fuera de alcance.
 
 ## Coordinación
-[Relevo entre IA](https://github.com/Casiusxp/Instrucciones-IA-Publica/blob/main/guias/relevo.md): roles, reserva y entrega. Registrar cada cambio real de etapa en la issue/PR. No gastar, fusionar ni desplegar sin aprobación expresa.
+[Relevo entre IA](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/guias/relevo.md): roles, reserva y entrega. Registrar cada cambio real de etapa en la issue/PR. No gastar, fusionar ni desplegar sin aprobación expresa.

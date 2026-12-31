@@ -50,7 +50,7 @@ class ComprobarTest(unittest.TestCase):
         self.assertFalla("#no-existe")
 
     def test_url_propia_de_main_a_archivo_inexistente(self):
-        self.anadir("README.md", "[roto](https://github.com/Casiusxp/Instrucciones-IA-Publica/blob/main/no.md)")
+        self.anadir("README.md", "[roto](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/no.md)")
         self.assertFalla("blob/main/no.md")
 
     def test_la_excepcion_solo_vale_en_su_archivo(self):

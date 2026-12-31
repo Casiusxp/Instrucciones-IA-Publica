@@ -2,7 +2,7 @@
 
 > Mantener en unas 100 líneas como máximo orientativo. Archivar notas antiguas en docs/history/ (índice con enlaces); no cargar ese historial por defecto.
 >
-> Recoge solo lo integrado y el checkpoint vigente. El estado de cada tarea abierta vive en su issue/PR ([relevo](https://github.com/Casiusxp/Instrucciones-IA-Publica/blob/main/guias/relevo.md)).
+> Recoge solo lo integrado y el checkpoint vigente. El estado de cada tarea abierta vive en su issue/PR ([relevo](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/guias/relevo.md)).
 
 ## Estado de versiones
 - Fecha/hora: [HUSO]

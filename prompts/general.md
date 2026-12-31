@@ -9,7 +9,7 @@ Cada bloque puede copiarse suelto: salvo P01, exige un AGENTS.md local autónomo
 ~~~text
 Proyecto: [NOMBRE / REPOSITORIO]. Objetivo: [OBJETIVO].
 Si ya tiene AGENTS.md, aplícalo. Si no tiene reglas, usa plantillas/proyecto/AGENTS.template.md de
-https://github.com/Casiusxp/Instrucciones-IA-Publica en el commit [SHA COMPLETO], no en main.
+https://github.com/Casiusxp/efficient-ai-workflows en el commit [SHA COMPLETO], no en main.
 Inspecciona la estructura existente de forma focalizada y adapta las plantillas
 AGENTS.md, PROJECT_STATE.md, PROJECT_MAP.md, TODO.md y DECISIONS.md
 solo cuando falten o sea necesario. No dupliques documentos existentes.

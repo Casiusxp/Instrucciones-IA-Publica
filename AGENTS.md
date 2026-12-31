@@ -34,4 +34,4 @@ Aplica estas reglas en el proyecto autorizado; él aporta requisitos y estado. B
 - Checkpoint en un bloque: objetivo; rama/PR/HEAD; cambios; pruebas; pendientes; siguiente actuación. Va en la issue/PR; sin ella o al integrar, en PROJECT_STATE.md; sin permiso de escritura, en la respuesta.
 - Informa en español, técnico y directo: cambios/hallazgos, pruebas reales, limitaciones y próxima tarea; sin volcar logs ni archivos.
 
-[Procedimientos opcionales](https://github.com/Casiusxp/Instrucciones-IA-Publica), si hacen falta.
+[Procedimientos opcionales](https://github.com/Casiusxp/efficient-ai-workflows), si hacen falta.
