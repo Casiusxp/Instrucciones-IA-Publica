@@ -10,4 +10,4 @@ Entornos autorizados: [PRUEBAS/PRODUCCIÓN], con código, datos y permisos separ
 Disparadores autorizados: [EVENTOS O NINGUNO]
 ```
 
-No pongas secretos ni datos personales. Coordinar no autoriza a fusionar, publicar, gastar ni activar Actions; quien implementa no audita ni integra. Detalle opcional: [relevo](https://github.com/Casiusxp/Instrucciones-IA-Publica/blob/main/guias/relevo.md).
+No pongas secretos ni datos personales. Coordinar no autoriza a fusionar, publicar, gastar ni activar Actions; quien implementa no audita ni integra. Detalle opcional: [relevo](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/guias/relevo.md).

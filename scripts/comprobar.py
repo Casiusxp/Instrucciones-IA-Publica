@@ -9,7 +9,7 @@ import pathlib
 import re
 import sys
 
-PROPIO = "https://github.com/Casiusxp/Instrucciones-IA-Publica/blob/main/"
+PROPIO = "https://github.com/Casiusxp/efficient-ai-workflows/blob/main/"
 PLANTILLA_RELEVO = "plantillas/claude-skills/.claude/skills/relevo/SKILL.md"
 
 # Rutas que solo existen en el proyecto de destino.
