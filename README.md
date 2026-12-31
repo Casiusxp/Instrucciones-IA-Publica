@@ -25,6 +25,7 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 | Development, debugging, tests, security and CI | [Quality and verification](guias/verificacion.md) |
 | Tool selection and code reduction | [Tools](guias/herramientas.md) |
 | Architectural decisions and visual design | [Architecture and design](guias/opcional/arquitectura-diseno.md) |
+| Android or hybrid app UI | [Android design: Frontend Design, Android Skills and Stitch](guias/opcional/diseno-android.md) |
 | Web research, external credits and document extraction | [Web search optimization](guias/consultas-web.md) |
 | Extract PDF, Word, Excel and HTML | [MarkItDown and Stirling PDF](guias/opcional/markitdown.md) |
 | Start, resume or switch AI assistants; general tasks | [General prompts](prompts/general.md) |
@@ -88,6 +89,7 @@ La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se co
 | Desarrollo, depuración, tests, seguridad y CI | [Calidad y verificación](guias/verificacion.md) |
 | Ajustes, elección de herramientas y reducir código | [Herramientas](guias/herramientas.md) |
 | Revisar decisiones arquitectónicas complejas y preparar una fase gráfica | [Elephant-Goldfish, 21st.dev y Unslop](guias/opcional/arquitectura-diseno.md) |
+| Diseñar o revisar una interfaz Android | [Diseño Android: Frontend Design, Android Skills y Stitch](guias/opcional/diseno-android.md) |
 | Consultas web, créditos externos, plugins y extracción documental | [Optimización de consultas web](guias/consultas-web.md) |
 | Extraer PDF, Word, Excel y HTML para análisis por IA | [MarkItDown y Stirling PDF](guias/opcional/markitdown.md) |
 | Crear proyecto, continuar o cambiar de IA; tareas generales, documentos o recurrentes | [Prompts generales](prompts/general.md) |
