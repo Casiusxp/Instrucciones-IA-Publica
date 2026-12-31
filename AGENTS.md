@@ -29,6 +29,7 @@ Aplica estas reglas en el proyecto autorizado; él aporta requisitos y estado. B
 - Verifica cuotas y costes reales, sin duplicar consumo; informa lo verificable. [Detalle](guias/consultas-web.md).
 
 ## Cierre
+- En proyectos con fases, el coordinador revisa el roadmap una vez al día mientras el proyecto esté activo; solo actualiza documento y diagrama si hay cambios verificados (hitos, decisiones, bloqueos y próximos pasos). Respeta reservas y deja la integración para una frontera segura; no repitas revisión ni CI por cada comentario. [Detalle](guias/opcional/automatizacion.md#roadmap-y-coordinación-desde-navegador).
 - Estado de cada tarea: su issue/PR, sin secretos ni datos personales. PROJECT_STATE.md (~100 líneas): solo lo integrado y el checkpoint vigente; archiva con enlaces y no borres notas ajenas.
 - Checkpoint en un bloque: objetivo; rama/PR/HEAD; cambios; pruebas; pendientes; siguiente actuación. Va en la issue/PR; sin ella o al integrar, en PROJECT_STATE.md; sin permiso de escritura, en la respuesta.
 - Informa en español, técnico y directo: cambios/hallazgos, pruebas reales, limitaciones y próxima tarea; sin volcar logs ni archivos.
