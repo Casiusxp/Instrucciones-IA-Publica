@@ -34,7 +34,7 @@ Apply these rules in the authorized project, the source of requirements/status. 
 
 <a id="herramientas-y-créditos-externos"></a>
 ## Tools and external credits
-- Each task: proactively suggest materially helpful tools; verify compatibility, permissions, security, license, maintenance and cost. Prefer free; avoid repeats. Councils: mandatory relevant tool use, see docs/decision-council.md in EAIW.
+- Each task: proactively suggest materially helpful tools; verify compatibility, permissions, security, license, maintenance and cost. Prefer free; avoid repeats. Before important unresolved decisions, use Council (EAIW docs/decision-council.md); relevant tools required.
 - Web: official API, direct access, native search before credit-based services. Download once and process locally where authorized; OCR only if needed.
 - Verify actual quotas/costs, avoid duplicated consumption; report verified facts. [Details](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/guias/consultas-web.md).
 

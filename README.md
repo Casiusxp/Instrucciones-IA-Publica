@@ -36,7 +36,7 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 | Reduce token waste and recover context | [Efficiency strategy](docs/en/efficiency.md) |
 | Start, resume or switch AI assistants; general tasks | [General prompts](prompts/general.md) |
 | Initial project setup and AI coordination | [Setup guide](docs/project-setup.md) |
-| Complex decision review | [Lightweight decision council](docs/decision-council.md) |
+| Important unresolved technical decisions | [Lightweight decision council](docs/decision-council.md) |
 | Manual Claude Code skills | [Claude skills template](plantillas/claude-skills/README.md) |
 | Configure Copilot or Claude Code | [Copilot](plantillas/adaptadores/copilot-instructions.md) · [CLAUDE.md](plantillas/adaptadores/CLAUDE.template.md) |
 | New project instructions | [Project AGENTS.md](plantillas/proyecto/AGENTS.template.md) |
@@ -131,7 +131,7 @@ La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se co
 | Cómo reducir consumo y recuperar contexto | [Estrategia de eficiencia](guias/eficiencia.md) |
 | Crear proyecto, continuar o cambiar de IA; tareas generales, documentos o recurrentes | [Prompts generales](prompts/general.md) |
 | Configuración inicial y coordinación entre IA | [Guía de configuración](docs/project-setup.md#configuración-del-proyecto-y-coordinación-segura) |
-| Decisiones complejas | [Consejo de decisión ligero](docs/decision-council.md#consejo-de-decisión-ligero) |
+| Decisiones técnicas importantes sin resolver | [Consejo de decisión ligero](docs/decision-council.md#consejo-de-decisión-ligero) |
 | Skills manuales de Claude Code | [Plantilla Claude](plantillas/claude-skills/README.md) |
 | Instalar instrucciones en Copilot o Claude Code | [Copilot](plantillas/adaptadores/copilot-instructions.md) · [CLAUDE.md](plantillas/adaptadores/CLAUDE.template.md) |
 | Instrucciones de un proyecto nuevo | [AGENTS.md de proyecto](plantillas/proyecto/AGENTS.template.md) |
