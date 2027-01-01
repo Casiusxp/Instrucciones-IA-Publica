@@ -2,7 +2,7 @@
 
 [Español](#skills-manuales-para-claude-code)
 
-Six short procedures with manual activation: `/retomar`, `/validar`, `/auditar`, `/relevo` `/roadmap-diario` and `/setup-project`.
+Six short procedures with manual activation: `/retomar`, `/validar`, `/auditar`, `/relevo`, `/roadmap-diario` and `/setup-project`.
 
 ## Installation in the project
 Copy the [.claude/skills](.claude/skills) directory to the target repository's root without overwriting customizations. Keep `AGENTS.md` and `PROJECT_STATE.md` as references; do not create another status file. Work on a branch and verify CI triggers before publishing changes. Open a new Claude Code session in the remote environment and check that it recognizes all six commands. No build or Actions run is necessary to verify recognition.
@@ -27,7 +27,7 @@ Adapted from this library's general procedures and practical experience. The `re
 
 # Skills manuales para Claude Code
 
-Seis procedimientos breves, con activación manual: `/retomar`, `/validar`, `/auditar`, `/relevo` `/roadmap-diario` y `/setup-project`.
+Seis procedimientos breves, con activación manual: `/retomar`, `/validar`, `/auditar`, `/relevo`, `/roadmap-diario` y `/setup-project`.
 
 ## Instalación en el proyecto
 Copia el directorio [.claude/skills](.claude/skills) a la raíz del repositorio destino, sin sobrescribir personalizaciones. Conserva `AGENTS.md` y `PROJECT_STATE.md` como referencias; no crees otro estado. Trabaja en una rama y verifica los disparadores de CI antes de publicar cambios. Abre una sesión nueva de Claude Code en el entorno remoto y comprueba que reconoce los seis comandos. No es preciso compilar ni ejecutar Actions para verificar el reconocimiento.
