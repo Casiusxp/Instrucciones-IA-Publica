@@ -1,5 +1,7 @@
 # Archivo: instalación y pilotos de herramientas
 
+[English](../en/docs/archivo/herramientas-pilotos.md) · Español
+
 Detalle de consulta puntual; la selección vigente está en [herramientas](../../guias/herramientas.md). Consultado el 27/12/2026: comprobar versiones antes de usarlo. Nada de esto autoriza a instalar.
 
 ## Headroom: piloto, no despliegue permanente

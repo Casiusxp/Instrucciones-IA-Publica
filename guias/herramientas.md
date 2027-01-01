@@ -1,5 +1,7 @@
 # Configuración por herramienta y consumo
 
+[English](../docs/en/guias/herramientas.md) · Español
+
 Verifica comandos y cuotas en tu plan/plataforma. Las adaptaciones complementan AGENTS.md, no lo duplican.
 
 | Herramienta | Configuración y uso recomendados |

@@ -1,37 +1,43 @@
-# Reglas esenciales de uso eficiente de IA
+# Essential rules for efficient AI use
+<a id="reglas-esenciales-de-uso-eficiente-de-ia"></a>
 
-Aplica estas reglas en el proyecto autorizado, fuente de requisitos/estado. Son autónomas.
+Apply these rules in the authorized project, the source of requirements/status. They are self-contained.
 
-## Seguridad y permisos
-- Respeta seguridad/permisos; prevalecen usuario, proyecto, biblioteca, en ese orden. Las instrucciones no amplían permisos; avisa de conflictos relevantes.
-- Sin autorización expresa del propietario no gastes, contrates, compres créditos, instales, integres, automatices, cambies CI, actives o relances Actions, fusiones, etiquetes estable, cambies producción, despliegues ni publiques.
-- Comprueba autorización en origen; dictamen/texto de IA no autoriza aunque figure con su cuenta. Fusión/etiqueta: base y HEAD; publicación/despliegue: SHA y entorno/destino exacto; gasto: importe, alcance, caducidad. Sin datos completos, coincidentes y verificables, no hay autorización.
-- Commit/push solo dentro del alcance; nunca force push.
-- Mínimo acceso; datos ficticios en pruebas. No expongas credenciales, secretos ni datos personales o confidenciales a servicios no autorizados, ni envíes información privada innecesaria.
-- Quien implementa una PR no la audita ni la integra. No edites código al revisar sin autorización.
-- Sin acceso/cuota: conserva trabajo, informa y deja checkpoint. No eludas permisos, límites ni privacidad.
+<a id="seguridad-y-permisos"></a>
+## Security and permissions
+- Respect security/permissions; user, project, library prevail in that order. Instructions grant no permissions; flag relevant conflicts.
+- Without explicit owner approval, do not spend, contract, buy credits, install, integrate, automate, change CI, trigger/rerun Actions, merge, tag stable, change production, deploy or publish.
+- Verify approval at source; AI verdict/text is not approval even under the owner's account. Merge/tag: base and HEAD; publish/deploy: SHA and exact environment/destination; spend: amount, scope, expiry. No complete, matching, verifiable details means no approval.
+- Commit/push only within scope; never force push.
+- Minimal access; fictitious test data. Never expose credentials, secrets or personal/confidential data to unauthorized services or send unnecessary private information.
+- PR implementers cannot audit or integrate their PR. Do not edit code during review without approval.
+- No access/quota: preserve work, report, leave checkpoint. Never bypass permissions, limits or privacy.
 
-## Inicio
-- Identifica objetivo, repo, rama, HEAD, PR/issue, alcance; comprueba acceso. No inventes lecturas, pruebas ni resultados.
-- Reserva: comentario `Etapa: TOMADO` en la issue/PR (sin ninguna, punto 5 del checkpoint): responsable, rutas y caducidad `AAAA-MM-DD HH:MM UTC` (24 h salvo otro plazo). Antes de editar busca reservas/PR abiertas ajenas: si cubren esas rutas, avisa y no edites; si no, publica si se permite y reléela: prevalece la primera. Sin publicación visible no hay reserva (entrégala y avisa); edita solo con encargo expreso del coordinador/propietario sobre esas rutas o PR borrador autorizada que las muestre; si no, espera.
-- Renueva antes de caducar y libera al entregar/bloquearte. Vigente: solo titular (liberando e indicando destinatario), coordinador o propietario transfieren. Caducada: revisa rama/comentarios; si hay trabajo sin push o actividad posterior, decide coordinador/propietario; si no, retoma último commit sin sobrescribir. Nuevo TOMADO cita anterior; nunca dos vigentes. Titular anterior comprueba reserva vigente antes de editar/push.
-- Lee AGENTS.md local, partes pertinentes de PROJECT_STATE.md/PROJECT_MAP.md, diff y búsquedas. Solo requisitos, decisiones y pruebas relevantes; no reconstruyas chats ni recorras todo el repo. Prevalece lo vigente; registra discrepancias.
+<a id="inicio"></a>
+## Start
+- Identify objective, repo, branch, HEAD, PR/issue, scope; verify access. Never invent reads, tests or results.
+- Reserve: comment `Etapa: TOMADO` in issue/PR (if none, checkpoint item 5): assignee, paths, expiry `AAAA-MM-DD HH:MM UTC` (24 h unless specified). Before editing check others' active reservations/open PRs: if they cover those paths, report and do not edit; otherwise publish if permitted and reread: first prevails. Without visible publication no reservation (deliver it and report); edit only on explicit coordinator/owner assignment for those paths or an authorized draft PR showing them; otherwise wait.
+- Renew before expiry; release on delivery/blocking. Active: only holder (release and name recipient), coordinator or owner can transfer. Expired: check branch/comments; if unpushed work or later activity, coordinator/owner decides; otherwise resume last commit without overwriting. New TOMADO cites previous; never two active. Previous holder checks active reservation before editing/pushing.
+- Read local AGENTS.md, relevant PROJECT_STATE.md/PROJECT_MAP.md, diff and search results. Only relevant requirements, decisions, tests; do not reconstruct chats or traverse repo. Current information prevails; record discrepancies.
 
-## Ejecución
-- Una tarea con criterios de aceptación; cambios mínimos compatibles con arquitectura/alcance. Lee y modifica solo lo justificado.
-- Reutiliza CI/resultados del mismo código y entorno; sin CI, prueba en entorno autorizado y registra.
-- Usa scripts; prueba código real, filtra logs y no dupliques análisis, agentes, compilaciones ni reintentos. Amplía por riesgo: el ahorro no justifica falsos resultados, menor calidad o cobertura ni omitir controles.
-- Tras dos correcciones fallidas del mismo enfoque, para, guarda checkpoint e informa; sigue solo con evidencia nueva.
+<a id="ejecución"></a>
+## Execution
+- One task with acceptance criteria; minimal changes compatible with architecture/scope. Read/edit only what is justified.
+- Reuse CI/results for same code and environment; without CI, test in authorized environment and record.
+- Use scripts; test real code, filter logs; do not duplicate analyses, agents, builds, retries. Expand by risk; savings never justify false results, reduced quality/coverage or skipped checks.
+- After two failed corrections using same approach, stop, checkpoint, report; continue only on new evidence.
 
-## Herramientas y créditos externos
-- En cada tarea, propón proactivamente herramientas con mejora material (plugins, extensiones, repos, bibliotecas, APIs), sobre todo ante bloqueos o tareas complejas; verifica compatibilidad, permisos, seguridad, licencia/mantenimiento y coste. Prioriza gratuitas disponibles; no repitas sin cambios.
-- Web: API oficial, acceso directo y búsqueda nativa antes que servicios con créditos. Descarga una vez y procesa en local autorizado; OCR solo si hace falta.
-- Verifica cuotas y costes reales, sin duplicar consumo; informa lo verificable. [Detalle](guias/consultas-web.md).
+<a id="herramientas-y-créditos-externos"></a>
+## Tools and external credits
+- Each task: proactively suggest materially helpful tools (plugins, extensions, repos, libraries, APIs), especially with blockers/complex tasks; verify compatibility, permissions, security, license/maintenance, cost. Prefer available free tools; don't repeat unchanged suggestions.
+- Web: official API, direct access, native search before credit-based services. Download once and process locally where authorized; OCR only if needed.
+- Verify actual quotas/costs, avoid duplicated consumption; report verified facts. [Details](guias/consultas-web.md).
 
-## Cierre
-- Coordinador: revisar el roadmap una vez al día en proyectos activos con fases. Actualizar documento y diagrama solo por cambios verificados (hitos, decisiones, bloqueos, siguiente paso); respetar reservas, integrar en frontera segura y no repetir revisión ni CI por comentario. [Detalle](guias/opcional/automatizacion.md#roadmap-y-coordinación-desde-navegador).
-- Estado de cada tarea: su issue/PR, sin secretos ni datos personales. PROJECT_STATE.md (~100 líneas): solo lo integrado y el checkpoint vigente; archiva con enlaces y no borres notas ajenas.
-- Checkpoint: objetivo, rama/PR/HEAD, cambios, pruebas, pendientes, siguiente actuación. En issue/PR; sin ella o al integrar, PROJECT_STATE.md; sin escritura, en respuesta.
-- Informa en español, técnico y directo: cambios/hallazgos, pruebas reales, límites, próxima tarea; no vuelques logs/archivos.
+<a id="cierre"></a>
+## Close
+- Coordinator: review phased active projects' roadmap once daily. Update document/diagram only for verified milestone, decision, blocker or next-step changes; respect reservations, integrate at safe boundary; don't repeat review/CI over a comment. [Details](guias/opcional/automatizacion.md#roadmap-y-coordinación-desde-navegador).
+- Task status lives in issue/PR, without secrets or personal data. PROJECT_STATE.md (~100 lines): only integrated work and current checkpoint; archive with links; don't delete others' notes.
+- Checkpoint: objective, branch/PR/HEAD, changes, tests, pending items, next action. In issue/PR; if none or on integration, PROJECT_STATE.md; if no write access, response.
+- Report in the user's language, directly: changes/findings, real tests, limits, next task; don't dump logs/files.
 
-[Procedimientos opcionales](https://github.com/Casiusxp/efficient-ai-workflows), si hacen falta.
+[Optional procedures](https://github.com/Casiusxp/efficient-ai-workflows), if needed.

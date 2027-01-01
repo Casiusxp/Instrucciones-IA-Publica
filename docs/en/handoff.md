@@ -33,7 +33,7 @@ Autorización del propietario: NINGUNA | acción; fusión/etiqueta: base y HEAD;
 Siguiente: responsable, acción concreta, autorización que falta (si alguna)
 ```
 
-Field guide: Issue/PR = issue or pull request; Emisor = sender and role; Etapa = stage (taken, implemented, audited, CI validated, blocked, integrated, environment verified); Reserva = reservation; Dictamen = verdict (approved, approved with observations, changes required, not applicable); Base y HEAD = verified full SHAs; Hecho/hallazgos = work done/findings; Evidencia = evidence, including unproven coverage; Autorización del propietario = owner's authorization (NINGUNA means none); Siguiente = next action.
+Fields: issue/PR, sender/role, stage, reservation, verdict, exact SHAs, findings, evidence/coverage gaps, owner authorization (NINGUNA = none), next action. See Roles, Events and Verdict below.
 
 The **checkpoint** in the [PROJECT_STATE.md template](../../plantillas/proyecto/PROJECT_STATE.md) is the same handoff summarized in six points, not another format: 1 Objective (issue and criteria); 2 Branch, PR and SHA (Base and HEAD); 3 Changes (Hecho); 4 Tests (Evidencia); 5 Pending items (open findings, blockers, active reservations); 6 Next (Siguiente and missing authorization).
 

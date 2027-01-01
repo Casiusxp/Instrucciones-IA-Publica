@@ -1,25 +1,25 @@
 ---
 name: auditar
-description: Audita seguridad y regresiones del diff respecto a la base real de la rama o PR. Solo cuando el usuario lo pida expresamente.
+description: Audit security and regressions in the diff against the real branch or PR base. Only when explicitly requested by the user.
 disable-model-invocation: true
-argument-hint: "[base o PR]"
+argument-hint: "[base or PR]"
 ---
 
-Objetivo o nota opcional: $ARGUMENTS
+Optional objective or note: $ARGUMENTS
 
-1. Lee `AGENTS.md` y únicamente la sección pertinente de `PROJECT_STATE.md`, si existen. Verifica el estado contra git y GitHub; si discrepan, avisa. No crees `ESTADO.md`.
-2. Base real: la de la PR (`baseRefName`). Sin PR, la que conste en `PROJECT_STATE.md` o `AGENTS.md`, contrastada con `git merge-base`. No supongas `main`; si sigue dudosa, pregunta.
-3. Revisa el diff desde el merge-base, más cambios sin confirmar y archivos nuevos.
-4. Busca secretos, inyecciones, fallos de validación o permisos, dependencias de riesgo y código afectado que pueda romperse.
-5. Confirma cada hallazgo en el código; lo no confirmado márcalo como duda.
-6. Si has implementado esta PR, dilo: tu revisión no es una auditoría independiente y el dictamen es NO APLICA.
+1. Read `AGENTS.md` and only the relevant section of `PROJECT_STATE.md`, if present. Verify status against git and GitHub; report discrepancies. Do not create `ESTADO.md`.
+2. Actual base: the PR's base (`baseRefName`). Without a PR, use the base recorded in `PROJECT_STATE.md` or `AGENTS.md`, checked against `git merge-base`. Do not assume `main`; if still uncertain, ask.
+3. Review the diff from the merge-base, including uncommitted changes and new files.
+4. Look for secrets, injection, validation or permission faults, risky dependencies and affected code that might break.
+5. Confirm each finding in the code; mark unconfirmed findings as uncertainty.
+6. If you implemented this PR, say so: your review is not an independent audit and the verdict is NO APLICA.
 
-Entrega:
-- SHA auditado completo (y base). Los cambios sin confirmar no quedan cubiertos: dilo.
-- Hallazgos por severidad (crítico / necesario / recomendación): archivo:línea, fallo y arreglo propuesto.
-- Dictamen: REQUIERE CAMBIOS (queda algo crítico o necesario), APROBADO CON OBSERVACIONES (solo recomendaciones o límites) o APROBADO. No autoriza a fusionar ni publicar.
-- Qué no revisaste.
+Deliver:
+- Complete audited SHA (and base). Uncommitted changes are not covered: say so.
+- Findings by severity (critical / required / recommendation): file:line, fault and proposed fix.
+- Verdict: REQUIERE CAMBIOS (critical or required work remains), APROBADO CON OBSERVACIONES (recommendations or limits only), or APROBADO. This does not authorize merging or publication.
+- What you did not review.
 
-No edites código. Publica el comentario en la PR solo si está autorizado.
+Do not edit code. Post the PR comment only if authorized.
 
-Límites: sin autorización expresa no actives ni relances Actions (tampoco mediante push o PR), no fusiones, no despliegues, no amplíes permisos ni generes gastos.
+Limits: without explicit approval do not trigger or rerun Actions (including via push or PR), merge, deploy, expand permissions or incur costs.

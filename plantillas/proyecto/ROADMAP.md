@@ -1,21 +1,23 @@
-# Roadmap · [PROYECTO] v[VERSIÓN]
+<a id="roadmap--proyecto-vversión"></a>
+# Roadmap · [PROJECT] v[VERSION]
 
-**Objetivo aprobado:** [resultado final y público destinatario]. Fecha de decisión: [fecha]. Fuente: [issue meta/requisitos]. Límites: [datos, entornos, coste, accesibilidad, plataforma y publicación]. No convertir las estimaciones en compromisos.
+**Approved objective:** [final outcome and target audience]. Decision date: [date]. Source: [goal issue/requirements]. Limits: [data, environments, cost, accessibility, platform and publication]. Do not turn estimates into commitments.
 
-![Diagrama del roadmap](ROADMAP.png)
+![Roadmap diagram](ROADMAP.png)
 
-Vincular al diagrama editable si existe. Exportar a imagen y versionarla en la misma rama que esta página; no depender de enlaces externos para recuperar el plan. Si aún no hay imagen, sustituir el marcador por «diagrama pendiente».
+Link the editable diagram if available. Export an image and version it on the same branch as this page; do not rely on external links to recover the plan. If no image exists yet, replace the placeholder with “diagram pending”.
 
-| Fase | Estado | Puerta de salida verificable | Dependencias | Responsable / evidencia |
+| Phase | Status | Verifiable exit gate | Dependencies | Owner / evidence |
 |---|---|---|---|---|
-| 0. Base | [estado] | [hechos y comprobaciones] | — | [enlace] |
-| 1. Estabilidad | [estado] | [pruebas y aceptación] | 0 | [rol / issue] |
-| 2. Diseño de entrega | [estado] | [arquitectura, requisitos, seguridad, coste aprobados] | 1 | [rol / issue] |
-| 3. Construcción y QA | [estado] | [validación en entorno aislado, datos ficticios] | 2 | [rol / issue] |
-| 4. Beta/aceptación | [estado] | [criterios, normativa/políticas y evidencias reales] | 3 | [rol / issue] |
-| 5. Publicación | [estado] | [aprobación explícita, validación post-entrega] | 4 | [rol / issue] |
+| 0. Baseline | [status] | [facts and checks] | — | [link] |
+| 1. Stability | [status] | [tests and acceptance] | 0 | [role / issue] |
+| 2. Delivery design | [status] | [approved architecture, requirements, security, cost] | 1 | [role / issue] |
+| 3. Build and QA | [status] | [isolated-environment validation, fictitious data] | 2 | [role / issue] |
+| 4. Beta/acceptance | [status] | [criteria, regulations/policies, real evidence] | 3 | [role / issue] |
+| 5. Publication | [status] | [explicit approval, post-delivery validation] | 4 | [role / issue] |
 
-Adaptar etapas a cada proyecto. Fechas y porcentajes solo si medidos o expresamente etiquetados como estimaciones. Separar lo implementado de lo validado y de lo publicado; no confundir versión de código con versión desplegada. Identificar decisiones pendientes y funcionalidades aplazadas. Revisión diaria única mientras el proyecto esté activo (corte: [fecha/hora], base: [SHA/enlace]). Contrastar cambios reales acumulados; actualizar documento y diagrama juntos solo si cambiaron hitos, decisiones, bloqueos o próximos pasos. Si nada cambió, no editar. Enlazar desde PROJECT_STATE.md; respetar reservas y no fusionar, activar CI, publicar ni gastar por el mero mantenimiento del roadmap; nunca usar un roadmap como autorización para actuar fuera de alcance.
+Adapt phases to each project. Include dates and percentages only if measured or explicitly marked as estimates. Distinguish implemented, validated and published work; do not confuse a code version with the deployed version. Identify pending decisions and deferred features. Review once daily while the project is active (cutoff: [date/time], base: [SHA/link]). Check actual accumulated changes; update document and diagram together only if milestones, decisions, blockers or next steps changed. If nothing changed, do not edit. Link from PROJECT_STATE.md; respect reservations, and do not merge, trigger CI, publish or spend merely to maintain the roadmap; never use the roadmap as authorization to act outside scope.
 
-## Coordinación
-[Relevo entre IA](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/guias/relevo.md): roles, reserva y entrega. Registrar cada cambio real de etapa en la issue/PR. No gastar, fusionar ni desplegar sin aprobación expresa.
+<a id="coordinación"></a>
+## Coordination
+[AI handoff](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/docs/en/handoff.md): roles, reservation and delivery. Record every actual stage change in the issue/PR. Do not spend, merge or deploy without explicit approval.

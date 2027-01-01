@@ -58,12 +58,12 @@ class ComprobarTest(unittest.TestCase):
         self.assertFalla("README.md")
 
     def test_plantilla_divergente(self):
-        self.cambiar("plantillas/proyecto/AGENTS.template.md", "nunca force push", "force push permitido")
+        self.cambiar("plantillas/proyecto/AGENTS.template.md", "never force push", "force push allowed")
         self.assertFalla("AGENTS.template.md no coincide")
 
     def test_checkpoint_de_relevo_divergente(self):
-        self.cambiar(RELEVO, "4. Pruebas y evidencia:", "4. Validación:")
-        self.assertFalla("Pruebas y evidencia")
+        self.cambiar(RELEVO, "4. Tests and evidence:", "4. Validation:")
+        self.assertFalla("Tests and evidence")
 
     def test_bloque_de_relevo_de_la_skill_divergente_del_canonico(self):
         self.cambiar("guias/relevo.md", "Emisor: IA y rol", "Autor: IA y rol")
@@ -82,12 +82,16 @@ class ComprobarTest(unittest.TestCase):
         self.assertFalla("carga más de 3000 tokens")
 
     def test_prompt_que_no_exige_agents_local(self):
-        self.cambiar("prompts/ingenieria.md", "Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.\n", "")
+        self.cambiar("prompts/ingenieria.md", "Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.\n", "")
         self.assertFalla("P07 no exige AGENTS.md local")
 
     def test_prompt_sin_barreras(self):
-        self.cambiar("prompts/entrega.md", "nunca hagas force push", "puedes forzar")
+        self.cambiar("prompts/entrega.md", "never force-push", "force-push allowed")
         self.assertFalla("P15 sin las barreras")
+
+    def test_prompt_operativo_ausente(self):
+        self.cambiar("prompts/ingenieria.md", "## P07.", "## P99.")
+        self.assertFalla("IDs operativos ausentes, repetidos o inesperados")
 
     def test_plantilla_antigua_divergente(self):
         self.anadir("plantillas/TODO.md", "otra cosa")

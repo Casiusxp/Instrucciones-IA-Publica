@@ -1,24 +1,30 @@
 <!-- redirección -->
-# Prompts: trabajo general, documentos, búsquedas y gráficos
+<a id="prompts-trabajo-general-documentos-búsquedas-y-gráficos"></a>
+# Prompts: general work, documents, searches and graphics
 
-**Movido** a [prompts/general.md](../prompts/general.md). Se conservan los títulos antiguos para los enlaces existentes; no copies este archivo como plantilla.
+**Moved** to [prompts/general.md](../prompts/general.md). The old headings are preserved as anchors for existing links; do not copy this file as a template.
 
-## P20. Tarea general con consumo controlado
+<a id="p20-tarea-general-con-consumo-controlado"></a>
+## P20. General task with controlled consumption
 
-Ver [prompts/general.md#p20-tarea-general-con-consumo-controlado](../prompts/general.md#p20-tarea-general-con-consumo-controlado).
+See [prompts/general.md#p20-tarea-general-con-consumo-controlado](../prompts/general.md#p20-tarea-general-con-consumo-controlado).
 
-## P21. Búsqueda o vigilancia recurrente
+<a id="p21-búsqueda-o-vigilancia-recurrente"></a>
+## P21. Recurring search or monitoring
 
-Ver [prompts/general.md#p21-búsqueda-o-vigilancia-recurrente](../prompts/general.md#p21-búsqueda-o-vigilancia-recurrente).
+See [prompts/general.md#p21-búsqueda-o-vigilancia-recurrente](../prompts/general.md#p21-búsqueda-o-vigilancia-recurrente).
 
-## P22. Documentos extensos y extracción
+<a id="p22-documentos-extensos-y-extracción"></a>
+## P22. Long documents and extraction
 
-Ver [prompts/general.md#p22-documentos-extensos-y-extracción](../prompts/general.md#p22-documentos-extensos-y-extracción).
+See [prompts/general.md#p22-documentos-extensos-y-extracción](../prompts/general.md#p22-documentos-extensos-y-extracción).
 
-## P23. Producción y revisión de lotes de imágenes/datos
+<a id="p23-producción-y-revisión-de-lotes-de-imágenesdatos"></a>
+## P23. Producing and reviewing batches of images/data
 
-Ver [prompts/general.md#p23-producción-y-revisión-de-lotes-de-imágenesdatos](../prompts/general.md#p23-producción-y-revisión-de-lotes-de-imágenesdatos).
+See [prompts/general.md#p23-producción-y-revisión-de-lotes-de-imágenesdatos](../prompts/general.md#p23-producción-y-revisión-de-lotes-de-imágenesdatos).
 
-## P24. Comparar herramientas o modelos
+<a id="p24-comparar-herramientas-o-modelos"></a>
+## P24. Compare tools or models
 
-Ver [prompts/general.md#p24-comparar-herramientas-o-modelos](../prompts/general.md#p24-comparar-herramientas-o-modelos).
+See [prompts/general.md#p24-comparar-herramientas-o-modelos](../prompts/general.md#p24-comparar-herramientas-o-modelos).

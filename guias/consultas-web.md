@@ -1,5 +1,7 @@
 # Consultas web y documentos: optimización obligatoria de recursos
 
+[English](../docs/en/guias/consultas-web.md) · Español
+
 Complementa [AGENTS.md](../AGENTS.md), sin ampliar permisos ni sustituir requisitos del proyecto. Objetivo: máxima precisión, cobertura, seguridad y rendimiento con el mínimo consumo razonable de créditos, tokens, cuota, cómputo, tiempo y dinero.
 
 ## 1. Descubrimiento proactivo

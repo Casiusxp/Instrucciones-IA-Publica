@@ -1,28 +1,35 @@
 <!-- redirección -->
-# Prompts: arrancar, retomar y transferir proyectos
+<a id="prompts-arrancar-retomar-y-transferir-proyectos"></a>
+# Prompts: starting, resuming and handing off projects
 
-**Movido** a [prompts/general.md](../prompts/general.md). Se conservan los títulos antiguos para los enlaces existentes; no copies este archivo como plantilla.
+**Moved** to [prompts/general.md](../prompts/general.md). The old headings are preserved as anchors for existing links; do not copy this file as a template.
 
-## P01. Configuración inicial de un proyecto nuevo
+<a id="p01-configuración-inicial-de-un-proyecto-nuevo"></a>
+## P01. Initial setup of a new project
 
-Ver [prompts/general.md#p01-configuración-inicial-de-un-proyecto-nuevo](../prompts/general.md#p01-configuración-inicial-de-un-proyecto-nuevo).
+See [prompts/general.md#p01-configuración-inicial-de-un-proyecto-nuevo](../prompts/general.md#p01-configuración-inicial-de-un-proyecto-nuevo).
 
-## P02. Nueva sesión sin leer el chat anterior
+<a id="p02-nueva-sesión-sin-leer-el-chat-anterior"></a>
+## P02. New session without reading the previous chat
 
-Ver [prompts/general.md#p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto](../prompts/general.md#p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto).
+See [prompts/general.md#p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto](../prompts/general.md#p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto).
 
-## P03. Recuperación desde un punto concreto (segundo prompt)
+<a id="p03-recuperación-desde-un-punto-concreto-segundo-prompt"></a>
+## P03. Recovery from a specific point (second prompt)
 
-Ver [prompts/general.md#p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto](../prompts/general.md#p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto).
+See [prompts/general.md#p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto](../prompts/general.md#p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto).
 
-## P04. Compactar antes del límite de cuota o de contexto
+<a id="p04-compactar-antes-del-límite-de-cuota-o-de-contexto"></a>
+## P04. Compact before the quota or context limit
 
-Ver [prompts/general.md#p04-compactar-antes-del-límite-de-cuota-o-de-contexto](../prompts/general.md#p04-compactar-antes-del-límite-de-cuota-o-de-contexto).
+See [prompts/general.md#p04-compactar-antes-del-límite-de-cuota-o-de-contexto](../prompts/general.md#p04-compactar-antes-del-límite-de-cuota-o-de-contexto).
 
-## P05. Transferir a otra IA
+<a id="p05-transferir-a-otra-ia"></a>
+## P05. Hand off to another AI
 
-Ver [prompts/general.md#p05-transferir-a-otra-ia](../prompts/general.md#p05-transferir-a-otra-ia).
+See [prompts/general.md#p05-transferir-a-otra-ia](../prompts/general.md#p05-transferir-a-otra-ia).
 
-## P06. Priorizar tareas cuando una IA agota cuota
+<a id="p06-priorizar-tareas-cuando-una-ia-agota-cuota"></a>
+## P06. Prioritize tasks when an AI runs out of quota
 
-Ver [prompts/general.md#p06-priorizar-tareas-cuando-una-ia-agota-cuota](../prompts/general.md#p06-priorizar-tareas-cuando-una-ia-agota-cuota).
+See [prompts/general.md#p06-priorizar-tareas-cuando-una-ia-agota-cuota](../prompts/general.md#p06-priorizar-tareas-cuando-una-ia-agota-cuota).

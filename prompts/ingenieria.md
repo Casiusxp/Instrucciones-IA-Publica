@@ -1,114 +1,123 @@
-# Prompts: desarrollo, depuración y auditoría
+# Prompts: development, debugging and auditing
+<a id="prompts-desarrollo-depuración-y-auditoría"></a>
 
-Cada bloque puede copiarse suelto: exige un AGENTS.md local autónomo (sin él, [P01](general.md)).
+Each block can be copied independently: it requires a self-contained local AGENTS.md (without it, [P01](general.md)).
 
-## P07. Desarrollo focalizado
+<a id="p07-desarrollo-focalizado"></a>
+## P07. Focused development
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Repositorio/rama/PR: [DATOS]. Tarea: [CAMBIO CONCRETO].
-Criterios de aceptación: [LISTA]. Fuera de alcance: [LÍMITES].
-Parte de [ARCHIVOS/DIFF/SÍMBOLO] y del último relevo. Conserva las decisiones aprobadas.
-Registra relevo IMPLEMENTADO en la issue/PR.
-Reutiliza CI válida y prueba el código real. No audites ni despliegues.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Repository/branch/PR: [DETAILS]. Task: [SPECIFIC CHANGE].
+Acceptance criteria: [LIST]. Out of scope: [LIMITS].
+Start from [FILES/DIFF/SYMBOL] and the latest handoff. Preserve approved decisions.
+Record the IMPLEMENTADO handoff in the issue/PR.
+Reuse valid CI and test real code. Do not audit or deploy.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P08. Depuración sin ensayo y error
+<a id="p08-depuración-sin-ensayo-y-error"></a>
+## P08. Debug without trial and error
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Error: [MENSAJE/LOG RELEVANTE]. Reproducción esperada: [PASOS].
-Repo/rama/SHA: [DATOS]. Localiza el punto de entrada y archivos relacionados.
-Distingue síntoma, evidencia y causa raíz. Formula hipótesis verificables;
-reproduce el fallo con la prueba mínima segura.
-Corrige la causa, no solo el mensaje. Ejecuta prueba de regresión y las
-dependencias afectadas. Si no puedes reproducirlo, registra lo comprobado
-y el bloqueo.
-No vuelques logs completos. Tras dos correcciones fallidas del mismo enfoque, para; sigue solo con evidencia nueva.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Error: [RELEVANT MESSAGE/LOG]. Expected reproduction: [STEPS].
+Repo/branch/SHA: [DETAILS]. Locate the entry point and related files.
+Distinguish symptom, evidence and root cause. Formulate testable hypotheses;
+reproduce the failure with the smallest safe test.
+Correct the cause, not just the message. Run a regression test and test the
+affected dependencies. If you cannot reproduce it, record what you verified
+and the blocker.
+Do not dump complete logs. After two failed fixes with the same approach, stop; continue only with new evidence.
 ~~~
 
-## P09. Auditoría independiente, sin edición
+<a id="p09-auditoría-independiente-sin-edición"></a>
+## P09. Independent audit, without editing
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Audita [REPO/PR] en el HEAD verificado [SHA] respecto a [BASE VALIDADA].
-No puedes haber implementado esa PR.
-Lee requisitos y decisiones afectados; revisa diff, dependencias y CI existente.
-Comprueba criterios funcionales, seguridad, persistencia y regresión.
-Indica el SHA auditado. Cada hallazgo: crítico/necesario/recomendación, archivo/línea, evidencia,
-impacto y corrección. Distingue reproducido, inspección y riesgo potencial.
-Reutiliza pruebas pertinentes y ejecuta solo las que aporten evidencia nueva.
-Dictamen: APROBADO / APROBADO CON OBSERVACIONES / REQUIERE CAMBIOS.
-Entrega relevo AUDITADO (guias/relevo.md); en la respuesta si no puedes comentar.
-No modifiques código.
-No publiques ni declares pruebas no ejecutadas.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Audit [REPO/PR] at verified HEAD [SHA] against [VALIDATED BASE].
+You must not have implemented that PR.
+Read affected requirements and decisions; review the diff, dependencies and existing CI.
+Check functional criteria, security, persistence and regression.
+State the audited SHA. Each finding: critical/necessary/recommendation, file/line, evidence,
+impact and correction. Distinguish reproduced findings, inspection and potential risk.
+Reuse relevant tests and run only those that provide new evidence.
+Verdict: APROBADO / APROBADO CON OBSERVACIONES / REQUIERE CAMBIOS.
+Deliver the AUDITADO handoff (guias/relevo.md); in the response if you cannot comment.
+Do not modify code.
+Do not publish or claim tests that were not run.
 ~~~
 
-## P10. Aplicar correcciones de auditoría
+<a id="p10-aplicar-correcciones-de-auditoría"></a>
+## P10. Apply audit corrections
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Aplica solo los hallazgos autorizados [IDs], en [REPO/RAMA/PR].
-Verifica commit auditado, HEAD actual y diff posterior. Si ya está corregido,
-verifica en vez de repetir. Revisa código real y escribe pruebas dirigidas
-para cada regresión. No incorpores recomendaciones no autorizadas.
-Registra relevo IMPLEMENTADO: SHA nuevo y, por ID, cambio, evidencia y límites.
-Mantén la misma rama si está autorizada.
-No etiquetes.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Apply only authorized findings [IDs], in [REPO/BRANCH/PR].
+Verify the audited commit, current HEAD and subsequent diff. If already fixed,
+verify instead of repeating. Review real code and write targeted tests
+for each regression. Do not incorporate unauthorized recommendations.
+Record the IMPLEMENTADO handoff: new SHA and, by ID, change, evidence and limits.
+Keep the same branch if authorized.
+Do not tag.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P11. Reauditoría diferencial
+<a id="p11-reauditoría-diferencial"></a>
+## P11. Differential re-audit
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Reaudita [PR/HEAD] desde [SHA AUDITADO], usando [LISTA DE HALLAZGOS].
-Comprueba únicamente correcciones y regresiones relacionadas, más cualquier
-cambio nuevo que afecte al alcance. Reutiliza CI válida del código actual.
-Por hallazgo: resuelto, parcial o pendiente, con evidencia.
-Indica SHA reauditado, riesgos nuevos, severidad y dictamen. No repitas toda la auditoría ni modifiques código.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Re-audit [PR/HEAD] from [AUDITED SHA], using [FINDINGS LIST].
+Check only corrections and related regressions, plus any
+new changes affecting the scope. Reuse valid CI for the current code.
+For each finding: resolved, partial or pending, with evidence.
+State the re-audited SHA, new risks, severity and verdict. Do not repeat the entire audit or modify code.
 ~~~
 
-## P12. Pruebas reales y control de cobertura
+<a id="p12-pruebas-reales-y-control-de-cobertura"></a>
+## P12. Real tests and coverage control
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Comprueba los criterios [LISTA] del código real en [SHA].
-Antes de ejecutar, comprueba los disparadores por rama/ruta/PR y la CI
-del SHA; si no se activa, realiza pruebas en entorno autorizado o informa.
-Reutiliza solo pruebas válidas.
-Las pruebas deben importar módulos reales o ejecutar la interfaz real.
-No dupliques la implementación dentro de tests ni confundas JSON roundtrip
-con persistencia completa. Prioriza sintaxis, tests unitarios y regresiones
-focalizadas; amplía a integración/E2E cuando el riesgo lo requiera.
-Usa un entorno aislado. Registra comando, resultado, SHA,
-cobertura efectiva y pruebas no realizadas.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Check criteria [LIST] against the real code at [SHA].
+Before running tests, check branch/path/PR triggers and CI
+for the SHA; if CI does not trigger, test in an authorized environment or report this.
+Reuse only valid tests.
+Tests must import real modules or execute the real interface.
+Do not duplicate implementation in tests or confuse JSON round-trip
+with complete persistence. Prioritize syntax, unit tests and focused
+regressions; expand to integration/E2E when risk requires it.
+Use an isolated environment. Record command, result, SHA,
+actual coverage and tests not run.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P13. Auditoría de seguridad focalizada
+<a id="p13-auditoría-de-seguridad-focalizada"></a>
+## P13. Focused security audit
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Revisa [RUTAS/PR] y flujos de autenticación, permisos, persistencia y datos.
-Verifica aislamiento entre usuarios, validación de entradas, parametrización
-de consultas, secretos, configuración y dependencias afectadas.
-No accedas a datos reales innecesarios ni uses producción para pruebas.
-Clasifica por gravedad, aporta evidencia y corrección; no instales
-herramientas ni edites código sin autorización. No declares una auditoría total
-si el alcance es parcial.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Review [PATHS/PR] and authentication, permissions, persistence and data flows.
+Verify isolation between users, input validation, query parameterization,
+secrets, configuration and affected dependencies.
+Do not access unnecessary real data or use production for tests.
+Classify by severity, provide evidence and correction; do not install
+tools or edit code without authorization. Do not claim a full audit
+if the scope is partial.
 ~~~
 
-## P14. Evaluar un modelo IA en un repositorio de pruebas
+<a id="p14-evaluar-un-modelo-ia-en-un-repositorio-de-pruebas"></a>
+## P14. Evaluate an AI model in a test repository
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Usa únicamente el repositorio privado de pruebas [REPO] y datos ficticios.
-Implementa [MISMO RETO ACOTADO] con [CRITERIOS] en una rama aislada.
-No accedas al proyecto oficial, no gastes, publiques ni hagas push sin permiso.
-Ejecuta comprobación de sintaxis y tests sobre la implementación real.
-Si hay UI, verifica el flujo real en navegador cuando esté disponible.
-Entrega archivos, pruebas exactas, limitaciones, tiempo y cuota visible
-si se conoce. No inventes métricas. El resultado se revisará independientemente.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Use only the private test repository [REPO] and fictitious data.
+Implement [SAME BOUNDED CHALLENGE] with [CRITERIA] in an isolated branch.
+Do not access the official project, spend, publish or push without permission.
+Run syntax checks and tests against the real implementation.
+If there is a UI, check the real flow in a browser when available.
+Deliver files, exact tests, limitations, time and visible quota
+if known. Do not invent metrics. The result will be reviewed independently.
 ~~~

@@ -1,5 +1,7 @@
 # Verificar sin duplicar trabajo: calidad, CI y seguridad
 
+[English](../docs/en/guias/verificacion.md) · Español
+
 Ahorro eficiente = eliminar trabajo redundante, no eliminar evidencia. Una prueba verde no basta si no comprueba el código real o el criterio solicitado.
 
 ## 1. Antes de ejecutar tests

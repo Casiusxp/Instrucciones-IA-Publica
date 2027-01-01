@@ -1,133 +1,143 @@
-# Prompts: proyectos, continuidad y trabajo general
+# Prompts: projects, continuity and general work
 
-Copia solo el bloque requerido. Sustituye los campos entre corchetes. Si la IA puede leer esta biblioteca, basta enlazar el archivo y especificar el título del procedimiento.
+Copy only the required block. Replace the bracketed fields. If the AI can read this library, linking the file and specifying the procedure title is enough.
 
-Cada bloque puede copiarse suelto: salvo P01, exige un AGENTS.md local autónomo y solo repite las barreras críticas.
+Each block can be copied independently: except P01, it requires a self-contained local AGENTS.md and repeats only the critical safeguards.
 
-## P01. Configuración inicial de un proyecto nuevo
+<a id="p01-configuración-inicial-de-un-proyecto-nuevo"></a>
+## P01. Initial setup of a new project
 
 ~~~text
-Proyecto: [NOMBRE / REPOSITORIO]. Objetivo: [OBJETIVO].
-Si ya tiene AGENTS.md, aplícalo. Si no tiene reglas, usa plantillas/proyecto/AGENTS.template.md de
-https://github.com/Casiusxp/efficient-ai-workflows en el commit [SHA COMPLETO], no en main.
-Inspecciona la estructura existente de forma focalizada y adapta las plantillas
-AGENTS.md, PROJECT_STATE.md, PROJECT_MAP.md, TODO.md y DECISIONS.md
-solo cuando falten o sea necesario. No dupliques documentos existentes.
-Define módulos, criterios de aceptación, límites y primera tarea pendiente.
-No desarrolles funcionalidades aún, ni cambies arquitectura, ni publiques.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
-Devuelve mapa y siguiente paso.
+Project: [NAME / REPOSITORY]. Objective: [OBJECTIVE].
+If it already has an AGENTS.md, apply it. If it has no rules, use plantillas/proyecto/AGENTS.template.md from
+https://github.com/Casiusxp/efficient-ai-workflows at commit [FULL SHA], not main.
+Inspect the existing structure selectively and adapt the templates
+AGENTS.md, PROJECT_STATE.md, PROJECT_MAP.md, TODO.md and DECISIONS.md
+only where missing or necessary. Do not duplicate existing documents.
+Define modules, acceptance criteria, limits and the first pending task.
+Do not develop features yet, change architecture or publish.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
+Return the map and next step.
 ~~~
 
-## P02. Retomar en una sesión nueva o desde un punto concreto
+<a id="p02-retomar-en-una-sesión-nueva-o-desde-un-punto-concreto"></a>
+## P02. Resume in a new session or from a specific point
 
-Incluye el antiguo P03.
+Includes the former P03.
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Retoma desde [REPOSITORIO], rama [RAMA], PR [NÚMERO O NINGUNA];
-commit conocido [SHA O NINGUNO]. Tarea: [ID/OBJETIVO]; módulo o ruta: [DATOS].
-Abre el último relevo, [SECCIÓN DE ESTADO] y [DIFF O INCIDENCIA].
-Comprueba HEAD y cambios posteriores. Registra el relevo tras verificar el resultado.
-No hagas acciones fuera del alcance, no repitas trabajo validado ni reconstruyas chats.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Resume from [REPOSITORY], branch [BRANCH], PR [NUMBER OR NONE];
+known commit [SHA OR NONE]. Task: [ID/OBJECTIVE]; module or path: [DETAILS].
+Open the latest handoff, [STATE SECTION] and [DIFF OR ISSUE].
+Check HEAD and subsequent changes. Record the handoff after verifying the result.
+Do not take actions outside scope, repeat validated work or reconstruct chats.
 ~~~
 
-## P04. Compactar antes del límite de cuota o de contexto
+<a id="p04-compactar-antes-del-límite-de-cuota-o-de-contexto"></a>
+## P04. Compact before the quota or context limit
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Detén la ampliación de alcance y registra el relevo (guias/relevo.md).
-Conserva trabajo no publicado y señala su ubicación/estado sin exponer secretos.
-Actualiza mapa solo si cambió.
-La nueva sesión debe poder retomar desde GitHub, no desde este chat.
-No repitas análisis ni pruebas.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Stop expanding the scope and record the handoff (guias/relevo.md).
+Preserve unpublished work and identify its location/state without exposing secrets.
+Update the map only if it changed.
+The new session must be able to resume from GitHub, not from this chat.
+Do not repeat analyses or tests.
 ~~~
 
-## P05. Transferir a otra IA
+<a id="p05-transferir-a-otra-ia"></a>
+## P05. Hand off to another AI
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Toma la tarea [ID] desde [REPO/RAMA/PR/HEAD]
-partiendo de su último relevo.
-Trabajo previo: [RESUMEN/EVIDENCIA]. Bloqueo: [SI EXISTE].
-Tu única tarea autorizada es [OBJETIVO]. Preserva cambios concurrentes y registra resultado y siguiente actuación.
-No repitas auditorías ni código ya resuelto.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Take task [ID] from [REPO/BRANCH/PR/HEAD]
+starting with its latest handoff.
+Previous work: [SUMMARY/EVIDENCE]. Blocker: [IF ANY].
+Your only authorized task is [OBJECTIVE]. Preserve concurrent changes and record the result and next action.
+Do not repeat audits or code that has already been resolved.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P06. Priorizar tareas cuando una IA agota cuota
+<a id="p06-priorizar-tareas-cuando-una-ia-agota-cuota"></a>
+## P06. Prioritize tasks when an AI runs out of quota
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Lee únicamente el estado vigente y TODO.md de [REPO], verifica PR/CI.
-Clasifica pendientes por bloqueo, riesgo, dependencia y esfuerzo aproximado.
-Propón una única siguiente tarea que pueda realizar [HERRAMIENTA DISPONIBLE]
-sin duplicar trabajo de otros agentes. Señala accesos necesarios y criterio
-de aceptación. No ejecutes cambios ni inicies tareas de pago.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Read only the current state and TODO.md of [REPO], verify PR/CI.
+Classify pending tasks by blockers, risk, dependency and approximate effort.
+Propose a single next task that [AVAILABLE TOOL] can perform
+without duplicating other agents' work. Identify necessary access and the
+acceptance criterion. Do not make changes or start paid tasks.
 ~~~
 
-## P20. Tarea general con consumo controlado
+<a id="p20-tarea-general-con-consumo-controlado"></a>
+## P20. General task with controlled consumption
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Objetivo: [RESULTADO Y FORMATO]. Contexto mínimo: [FUENTES/ARCHIVOS].
-Usa solo información relevante. Si falta un dato, búscalo en fuentes autorizadas
-o indica la incertidumbre; no reconstruyas conversaciones enteras.
-No hagas tareas no solicitadas. Entrega el resultado y las limitaciones
-en formato directo. Si hay varias fases, registra el punto de control y
-siguiente tarea en el espacio de trabajo autorizado.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Objective: [RESULT AND FORMAT]. Minimal context: [SOURCES/FILES].
+Use only relevant information. If a fact is missing, find it in authorized sources
+or state the uncertainty; do not reconstruct entire conversations.
+Do not perform unrequested tasks. Deliver the result and limitations
+in a direct format. If there are multiple phases, record the checkpoint and
+next task in the authorized workspace.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P21. Búsqueda o vigilancia recurrente
+<a id="p21-búsqueda-o-vigilancia-recurrente"></a>
+## P21. Recurring search or monitoring
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Vigila únicamente [FUENTES/ENTIDADES/PERIODO] y [CRITERIOS].
-Mantén un registro estructurado de URLs, fecha de consulta, versión,
-resultado y errores. Usa comprobaciones deterministas cuando sea posible;
-reserva IA para interpretar contenido ambiguo y nuevos resultados.
-Deduplica mediante identificadores y comparación con el último estado.
-Verifica enlaces, fechas y fuente primaria antes de alertar.
-No repitas alertas sin novedades; no confundas falta de acceso con ausencia
-de resultado. Si falla una ejecución, recupera el intervalo pendiente.
-Reporta solo cambios relevantes, incidencias y cobertura real.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Monitor only [SOURCES/ENTITIES/PERIOD] and [CRITERIA].
+Maintain a structured record of URLs, retrieval date, version,
+result and errors. Use deterministic checks where possible;
+reserve AI for interpreting ambiguous content and new results.
+Deduplicate by identifiers and comparison with the latest state.
+Verify links, dates and the primary source before sending alerts.
+Do not repeat alerts without new information; do not confuse lack of access with absence
+of results. If a run fails, recover the missed interval.
+Report only relevant changes, issues and actual coverage.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P22. Documentos extensos y extracción
+<a id="p22-documentos-extensos-y-extracción"></a>
+## P22. Long documents and extraction
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Extrae [CAMPOS/CONCLUSIONES] de [DOCUMENTOS AUTORIZADOS].
-Usa índice, encabezados, búsqueda y secciones relevantes; si el objetivo
-requiere revisión completa (por ejemplo verificar todas las apariciones),
-realízala y registra cobertura. Conserva referencias de página y sección.
-No pegues documentos completos en chat; entrega resultado estructurado,
-incertidumbres y fuentes. No expongas información personal innecesaria.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Extract [FIELDS/CONCLUSIONS] from [AUTHORIZED DOCUMENTS].
+Use the index, headings, search and relevant sections; if the objective
+requires a full review (e.g. checking all occurrences),
+perform it and record coverage. Preserve page and section references.
+Do not paste complete documents into chat; deliver structured results,
+uncertainties and sources. Do not expose unnecessary personal information.
 ~~~
 
-## P23. Producción y revisión de lotes de imágenes/datos
+<a id="p23-producción-y-revisión-de-lotes-de-imágenesdatos"></a>
+## P23. Producing and reviewing batches of images/data
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Trabaja sobre el inventario [MANIFIESTO] y patrón aprobado [REFERENCIA].
-Comprueba IDs, estado, dimensiones, formatos, duplicados y archivos faltantes
-mediante scripts donde proceda. Usa IA para calidad visual/semántica que
-no pueda comprobarse automáticamente. Procesa solo pendientes o rechazados,
-en lotes acotados. No regenere elementos ya aprobados salvo error demostrado.
-Conserva originales, manifiesto, resultado y excepciones. Validación antes
-de integración. No consumir servicios de pago sin autorización.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Work from inventory [MANIFEST] and the approved pattern [REFERENCE].
+Check IDs, status, dimensions, formats, duplicates and missing files
+with scripts where appropriate. Use AI for visual/semantic quality
+that cannot be checked automatically. Process only pending or rejected items
+in bounded batches. Do not regenerate approved items unless an error is demonstrated.
+Preserve originals, manifest, result and exceptions. Validate before
+integration. Do not consume paid services without authorization.
 ~~~
 
-## P24. Comparar herramientas o modelos
+<a id="p24-comparar-herramientas-o-modelos"></a>
+## P24. Compare tools or models
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Compara [HERRAMIENTAS] para [TAREA] usando el mismo reto, datos ficticios,
-criterios y entorno cuando sea posible. Mide resultado funcional, exactitud,
-pruebas reales, tiempo y cuota/coste observable. Verifica condiciones,
-privacidad y límites oficiales; no extrapoles promociones a uso ilimitado.
-Separa hechos medidos de estimaciones. Recomienda la herramienta más adecuada
-sin contratar ni cambiar configuración de pago.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Compare [TOOLS] for [TASK] using the same challenge, fictitious data,
+criteria and environment where possible. Measure functional outcome, accuracy,
+real tests, time and observable quota/cost. Verify official terms,
+privacy and limits; do not extrapolate promotions to unlimited use.
+Separate measured facts from estimates. Recommend the most suitable tool
+without subscribing or changing payment settings.
 ~~~

@@ -1,5 +1,7 @@
 # Diseño de aplicaciones Android: flujo selectivo
 
+[English](../../docs/en/guias/opcional/diseno-android.md) · Español
+
 Guía opcional, sin modificar la arquitectura ni el diseño aprobado. Elegir la herramienta mínima de la fase; no cargar todas las skills ni generar propuestas por cada corrección. [Reglas esenciales](../../AGENTS.md) y [herramientas](../herramientas.md).
 
 ## Tres herramientas complementarias

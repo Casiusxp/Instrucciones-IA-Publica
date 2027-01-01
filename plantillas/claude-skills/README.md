@@ -1,3 +1,29 @@
+# Manual skills for Claude Code
+
+[Español](#skills-manuales-para-claude-code)
+
+Five short procedures with manual activation: `/retomar`, `/validar`, `/auditar`, `/relevo` and `/roadmap-diario`.
+
+## Installation in the project
+Copy the [.claude/skills](.claude/skills) directory to the target repository's root without overwriting customizations. Keep `AGENTS.md` and `PROJECT_STATE.md` as references; do not create another status file. Work on a branch and verify CI triggers before publishing changes. Open a new Claude Code session in the remote environment and check that it recognizes all five commands. No build or Actions run is necessary to verify recognition.
+
+| Command | Purpose |
+|---|---|
+| `/retomar` | Recover status from GitHub without editing |
+| `/validar` | Reuse CI and check necessary regressions |
+| `/auditar` | Audit a SHA without editing: severity-ranked findings and verdict |
+| `/relevo` | Handoff in issue/PR; if none, six-item checkpoint with previous checkpoint archived |
+| `/roadmap-diario` | Coordinated daily review of roadmap and GitHub Projects board, with evidence and deduplication |
+
+All five have `disable-model-invocation: true`. Do not install simultaneously account-level or personal versions with identical names if strictly manual activation must be retained. The rules grant no permissions and guarantee no particular savings. See [official Claude Code documentation](https://code.claude.com/docs/en/skills).
+
+The roadmap skill is portable as Markdown: if another agent supports Agent Skills, install just its folder at the documented compatible path (e.g. `.agents/skills/` for some clients) after approval; otherwise apply the guide directly when resuming. Do not depend on a ChatGPT task or treat the skill as a scheduler. Do not copy two identically named versions at once. Check actual activation and compatibility before use.
+
+## Source
+Adapted from this library's general procedures and practical experience. The `relevo` skill creates the history even without a previous checkpoint. Keep the general template here and selectively synchronize future adaptations without duplicating project documentation.
+
+---
+
 # Skills manuales para Claude Code
 
 Cinco procedimientos breves, con activación manual: `/retomar`, `/validar`, `/auditar`, `/relevo` y `/roadmap-diario`.

@@ -1,5 +1,7 @@
 # Eficiencia de tokens, cuota y tiempo
 
+[English](../docs/en/efficiency.md) · Español
+
 ## 1. Qué optimizar realmente
 
 Entrada: instrucciones, historial enviado, archivos y resultados de herramientas. Salida: respuestas y, según proveedor, razonamiento. Llamadas, modelos premium, cómputo y almacenamiento pueden tener cuotas aparte. Menos texto visible no garantiza menor coste. No prometas porcentajes sin medir.

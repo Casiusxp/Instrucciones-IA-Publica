@@ -53,10 +53,10 @@ COPIAS["plantillas/AGENTS.md"] = "plantillas/proyecto/AGENTS.template.md"
 COPIAS["plantillas/copilot-instructions.md"] = "plantillas/adaptadores/copilot-instructions.md"
 
 # Cada prompt se copia suelto.
-EXIGE_AGENTS = "Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01."
-BARRERAS = ("Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances "
-            "Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos "
-            "personales; prueba con datos ficticios.")
+EXIGE_AGENTS = "Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first."
+BARRERAS = ("Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun "
+            "Actions (including via push or PR); never force-push. Do not expose secrets or personal data; "
+            "test with fictitious data.")
 CON_BARRERAS = {"P01", "P05", "P07", "P10", "P12", "P15", "P16", "P17", "P20", "P21", "P25"}
 
 
@@ -105,9 +105,9 @@ def comprobar_enlaces(raiz, textos):
 
 def reglas(texto):
     """Cuerpo común de AGENTS.md y su copia, sin las diferencias admitidas."""
-    inicio = texto.find("Aplica estas reglas")
+    inicio = texto.find("Apply these rules")
     cuerpo = texto[max(inicio, 0):].replace(PROPIO, "")
-    return cuerpo.replace(", si hay acceso; las reglas anteriores son autónomas", "").strip()
+    return cuerpo.strip()
 
 
 def comprobar_copias(textos):
@@ -152,14 +152,19 @@ def comprobar_antiguas(textos):
 
 def comprobar_prompts(textos):
     errores = []
+    vistos = []
     for ruta, texto in textos.items():
         if not ruta.startswith("prompts/"):
             continue
         for ident, cuerpo in re.findall(r"^## (P\d\d)\..*?~~~text\n(.*?)~~~", texto, re.M | re.S):
+            vistos.append(ident)
             if ident != "P01" and EXIGE_AGENTS not in cuerpo:
                 errores.append(f"{ruta}: {ident} no exige AGENTS.md local ni P01")
             if ident in CON_BARRERAS and BARRERAS not in cuerpo:
                 errores.append(f"{ruta}: {ident} sin las barreras de seguridad y autorización")
+    esperados = {f"P{i:02d}" for i in range(1, 27)} - {"P03"}  # alias de P02
+    if set(vistos) != esperados or len(vistos) != len(esperados):
+        errores.append("prompts: IDs operativos ausentes, repetidos o inesperados")
     return errores
 
 

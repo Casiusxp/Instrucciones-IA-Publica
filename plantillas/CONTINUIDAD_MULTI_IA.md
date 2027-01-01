@@ -1,6 +1,7 @@
-# Coordinación entre IA
+<a id="coordinación-entre-ia"></a>
+# AI coordination
 
-Datos propios del proyecto. Las reglas, la reserva y el relevo están en el AGENTS.md local, que basta sin la biblioteca; sin él, no edites ni publiques hasta instalarlo.
+Project-specific data. Rules, reservations and handoffs are in the local AGENTS.md, which is self-contained without the library; without it, do not edit or publish until it is installed.
 
 ```text
 Fuente de verdad: [REPO Y RAMAS]
@@ -10,4 +11,4 @@ Entornos autorizados: [PRUEBAS/PRODUCCIÓN], con código, datos y permisos separ
 Disparadores autorizados: [EVENTOS O NINGUNO]
 ```
 
-No pongas secretos ni datos personales. Coordinar no autoriza a fusionar, publicar, gastar ni activar Actions; quien implementa no audita ni integra. Detalle opcional: [relevo](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/guias/relevo.md).
+Keep out secrets and personal data. Coordination does not authorize merging, publishing, spending or triggering Actions; implementers do not audit or integrate. Optional details: [handoff](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/docs/en/handoff.md).

@@ -1,0 +1,26 @@
+# Photo editing: preserving people while changing the background
+
+> English translation of the [Spanish source](../../../../guias/opcional/edicion-fotografica.md) at commit `d52c01a4b15b3dcd4043b638b993db34a32936cb`.
+
+Optional procedure when replacing a background while preserving people's identity, pose, expression and proportions. Apply [AGENTS.md](../../AGENTS.md) and [tool selection (Spanish)](../../../../guias/herramientas.md). Do not send photographs, personal data or files to third parties without specific authorization; prefer authorized local processing, without automatic connections, installations, downloads or spending. If the requested edit affects the subjects, specify it separately: this procedure does not authorize changes to them.
+
+## Tools, according to availability and resources
+
+- [Rembg](https://github.com/danielgatis/rembg) (MIT code): segmentation and alpha mask using BiRefNet; if the general model runs out of memory, consider the already available general-lite variant. Confirm license and version of each model/weight separately from the tool, resources and actual cost.
+- [ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG), AILab_BiRefNetV2 node and [BiRefNet V2](https://github.com/ZhengPeng7/BiRefNet-V2) models: local alternative for segmentation and mask refinement, with Lite variant where appropriate. Verify weight origin/license, extension, dependencies, memory, and that it does not automatically download or use network or telemetry without authorization. Do not assume equivalence between a Rembg Lite model and a V2 Lite variant.
+- [Adobe for ChatGPT](https://helpx.adobe.com/creative-cloud/apps/integration-with-other-apps/adobe-connectors/adobe-for-chatgpt.html): optional connector for editing tools if available and connected with authorization after checking terms, privacy and quota. Do not assume free use, universal availability or active connection; it is not connected and was not tested in this pilot.
+
+## Workflow and verification
+
+1. **Preserve the original.** Save a complete copy under authorized access, record dimensions, orientation, color profile and hash. Define what must remain identical: face (including eyes, expression and features), body, clothing, hands, posture and relative position. Work with the same coordinates and size, without resizing or regenerating people.
+2. **Separate subject and background.** Create an alpha mask and inspect it at actual size; check hair, hands, gaps between arms/body or people, feet, clothing and fine details. Correct edges locally with a conservative mask and check against light/dark backgrounds: do not cut parts off, leave halos or incorporate remnants of the old background. Distinguish the opaque protected region from the partial edge transition; review separately.
+3. **Generate only the background.** Use a scene description or authorized material without sending the personal photograph to an unauthorized external generator. Generate/reuse a separate background with compatible perspective, lighting and size. Do not accept a generative image that replaces subjects even if recognizable.
+4. **Composite original pixels.** Keep protected regions at alpha 1, compositing original RGB over the new background; blend only the necessary transition. Do not apply global filters, facial enhancement, restoration, relighting or smoothing that changes protected pixels. Use a lossless master output and retain layers/mask for corrections. For lossy formats, distinguish the effect of compression and do not promise exact equality in them.
+5. **Verify before delivery.** Compare original and master output aligned and decoded in a consistent color space: pixel differences for each facial region and other protected regions (must be zero when invariance is required); check geometry, number of people, proportions, elements and positions without distortions. Visually audit cutout at actual and enlarged size, including transparency, gaps and edges, consistency with background and shadows. Face equality does not imply cutout quality or preservation of the body; correct only mask/background if it fails and repeat affected checks.
+6. **Delivery.** Retain original, mask and editable composite, versions/configuration and result; document hashes, region comparison and limits. Do not publish files or share private data by applying this guide.
+
+## Technical pilot and decision
+
+- Rembg 2.0.100 on CPU with BiRefNet general: memory failure (OOM, exit 137). The general-lite variant produced a mask; compositing preserved the compared protected regions exactly. This does not imply universal mask quality.
+- ComfyUI 0.50.0 (commit `507b58302b1a4c466d64be50aca5173c88c30da6`), ComfyUI-RMBG (`dfab7036c4e295ab37d67d39b76e2bf06205cea7`), PyTorch 2.16.0+cpu: AILab_BiRefNetV2, V2 Lite-DIS5K variant (68 MB safetensors weights), `process_res=768`, offline CPU, local API status success in 4.04 s of prompt execution, original-resolution mask. Not total editing time; full V2 and GPU not verified. Not equivalent to visual quality approval.
+- Choose the smallest effective tool: compare total time, memory, segmentation errors, corrections and visual quality in authorized cases. Do not promise universal results or unmeasured savings; if the cutout fails, use localized adjustment or an authorized alternative without regenerating people.
