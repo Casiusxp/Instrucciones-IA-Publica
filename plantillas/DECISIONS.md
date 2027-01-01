@@ -1,14 +1,16 @@
-# Decisiones persistentes
+<a id="decisiones-persistentes"></a>
+# Persistent decisions
 
-Registrar decisiones aprobadas y sus consecuencias, no debates completos.
+Record approved decisions and their consequences, not entire debates.
 
-## D001 — [TÍTULO]
-- Fecha: [FECHA]
-- Estado: [PROPUESTA/APROBADA/SUSTITUIDA]
-- Contexto: [POR QUÉ SE NECESITA]
-- Decisión: [QUÉ SE HARÁ Y QUÉ NO]
-- Razón y consecuencias: [BREVE]
-- Evidencia / PR / requisito: [REFERENCIA]
-- Reemplaza o depende de: [ID SI PROCEDE]
+<a id="d001--título"></a>
+## D001 — [TITLE]
+- Date: [DATE]
+- Status: [PROPOSED/APPROVED/SUPERSEDED]
+- Context: [WHY THIS IS NEEDED]
+- Decision: [WHAT WILL AND WILL NOT BE DONE]
+- Reason and consequences: [BRIEF]
+- Evidence / PR / requirement: [REFERENCE]
+- Supersedes or depends on: [ID IF APPLICABLE]
 
-No reabrir decisiones aprobadas sin nueva evidencia o solicitud.
+Do not reopen approved decisions without new evidence or a request.

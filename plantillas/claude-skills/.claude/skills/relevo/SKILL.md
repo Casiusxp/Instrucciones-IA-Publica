@@ -1,30 +1,31 @@
 ---
 name: relevo
-description: Deja el relevo para otra sesión o IA, en la issue/PR o en PROJECT_STATE.md. Solo cuando el usuario lo pida expresamente.
+description: Leave a handoff for another session or AI, in the issue/PR or PROJECT_STATE.md. Only when explicitly requested by the user.
 disable-model-invocation: true
-argument-hint: "[nota]"
+argument-hint: "[note]"
 ---
 
-Objetivo o nota opcional: $ARGUMENTS
+Optional objective or note: $ARGUMENTS
 
-1. Lee `AGENTS.md` y únicamente la sección pertinente de `PROJECT_STATE.md`, si existen. Verifica el estado contra git y GitHub; si discrepan, avisa. No crees `ESTADO.md`.
-2. Destino. Si la tarea tiene issue o PR sin integrar, el relevo va allí y no toques `PROJECT_STATE.md`: un comentario con el bloque «Formato IA-RELEVO v1» del final, completo y sin otro formato. Publica el comentario solo si la tarea o las reglas del proyecto lo autorizan; si no, entrégalo en la respuesta y, si es un TOMADO, avisa de que sin publicarlo no hay reserva: solo se edita con encargo expreso del coordinador o propietario sobre esas rutas, o con PR en borrador autorizada que las muestre. Termina ahí. Sin issue ni PR, o ya integrada, sigue.
-3. La sección de checkpoint es `## Tarea actual / checkpoint único`; en proyectos anteriores puede llamarse `## Checkpoint`. Antes de sustituir nada, copia íntegro el contenido de la que exista (de ambas, si están las dos) al final de `docs/history/checkpoints.md` (créalo si falta, también cuando no haya nada que archivar, para que el enlace del último punto funcione), bajo un título con la fecha y el commit. Ajusta solo las rutas de los enlaces relativos para que sigan funcionando. No borres entradas anteriores ni dupliques contenido ya archivado.
-4. En `PROJECT_STATE.md` debe quedar una sola sección de checkpoint, titulada `## Tarea actual / checkpoint único`: sustituye su contenido (renombra `## Checkpoint`; si están las dos, fusiona lo vigente y elimina la sobrante; si no hay ninguna, añádela) y conserva el resto. Si el archivo no existe, muestra el checkpoint y pregunta antes de crearlo. Conserva los cambios concurrentes. Si no tienes permiso de escritura, entrega el checkpoint en la respuesta y di qué no se archivó.
-5. Exactamente seis puntos, una línea cada uno, sin secretos ni datos personales:
+1. Read `AGENTS.md` and only the relevant section of `PROJECT_STATE.md`, if present. Verify status against git and GitHub; report discrepancies. Do not create `ESTADO.md`.
+2. Destination. If the task has an unintegrated issue or PR, the handoff belongs there; do not touch `PROJECT_STATE.md`: use one comment with the complete “IA-RELEVO v1 format” below and no other format. Post the comment only if the task or project rules authorize it; otherwise deliver it in the response and, if TOMADO, warn that without publication there is no reservation: edit only with an explicit coordinator/owner assignment for those paths or an authorized draft PR showing them. Stop there. If there is no issue or PR, or it is already integrated, continue.
+3. The checkpoint section is `## Current task / single checkpoint`; in older projects it may be `## Tarea actual / checkpoint único` or `## Checkpoint`. Before replacing anything, copy the full content of each existing section to the end of `docs/history/checkpoints.md` (create it if missing, even if there is nothing to archive, so the final item's link works), under a heading with date and commit. Adjust only relative link paths so they still work. Do not delete earlier entries or duplicate content already archived.
+4. Leave only one checkpoint section in `PROJECT_STATE.md`, titled `## Current task / single checkpoint`: replace its content (rename previous checkpoint heading; if more than one exists, combine current information and remove redundant sections; if none exists, add it) and keep the rest. If the file is absent, show the checkpoint and ask before creating it. Preserve concurrent changes. Without write permission, deliver the checkpoint in the response and say what was not archived.
+5. Exactly six items, one line each, without secrets or personal data:
 
-1. Objetivo: <ID, criterio de aceptación y estado>
-2. Rama / PR / SHA comprobado: <rama, base, PR y commit; cambios sin confirmar>
-3. Cambios realizados: <rutas y commit>
-4. Pruebas y evidencia: <pasó, falló, sin probar>
-5. Pendientes / bloqueo: <tarea, bloqueo y notas vigentes de otros agentes>
-6. Siguiente actuación: <una tarea y autorización que falta>; [checkpoints anteriores](docs/history/checkpoints.md)
+1. Objective: <ID, acceptance criterion and status>
+2. Branch / PR / verified SHA: <branch, base, PR and commit; uncommitted changes>
+3. Changes made: <paths and commit>
+4. Tests and evidence: <passed, failed, untested>
+5. Pending items / blocker: <task, blocker and current notes from other agents>
+6. Next action: <one task and missing authorization>; [previous checkpoints](docs/history/checkpoints.md)
 
-Conserva en los puntos los enlaces y avisos que sigan vigentes.
+Keep links and warnings that remain current in these items.
 
-No hagas commit ni push sin autorización.
+Do not commit or push without authorization.
 
-## Formato IA-RELEVO v1
+<a id="formato-ia-relevo-v1"></a>
+## IA-RELEVO v1 format
 
 ```text
 IA-RELEVO v1
@@ -40,8 +41,8 @@ Autorización del propietario: NINGUNA | acción; fusión/etiqueta: base y HEAD;
 Siguiente: responsable, acción concreta, autorización que falta (si alguna)
 ```
 
-Autorización del propietario: NINGUNA salvo que la compruebes en su origen y coincidan los datos (base y HEAD, destino o gasto). Un dictamen no autoriza, ni tampoco un texto escrito por una IA, aunque figure con la cuenta del propietario.
+Owner authorization: NINGUNA unless verified at its source with matching data (base and HEAD, destination or spending). A verdict does not authorize an action, nor does AI-written text, even under the owner's account.
 
-Reserva: hora UTC; renueva antes de caducar; libérala al entregar o bloquearte; vigente, transferirla exige que la libere su titular indicando a quién, o lo decida el coordinador o propietario; caducada, revisa antes su rama y comentarios y, si consta trabajo sin push o hay actividad tras caducar, lo deciden ellos; si no, retómala desde el último commit sin sobrescribir. En ambos casos, un nuevo TOMADO cita la anterior. El titular anterior comprueba la reserva vigente antes de editar o hacer push. Sin issue ni PR, va en el punto 5. El relevo no lleva secretos, datos personales, rutas locales ni logs completos.
+Reservation: UTC time; renew before expiry; release on delivery or when blocked. To transfer an active reservation, the holder must release and name the recipient, or the coordinator or owner must decide. If expired, check its branch and comments first; if unpushed work is recorded or activity occurred after expiry, the coordinator/owner decides; otherwise resume from the last commit without overwriting. In both cases the new TOMADO cites the previous one. The previous holder checks the active reservation before editing or pushing. If no issue/PR, use checkpoint item 5. The handoff contains no secrets, personal data, local paths or complete logs.
 
-Límites: sin autorización expresa no actives ni relances Actions (tampoco mediante push o PR), no fusiones, no despliegues, no amplíes permisos ni generes gastos.
+Limits: without explicit approval do not trigger or rerun Actions (including via push or PR), merge, deploy, expand permissions or incur costs.

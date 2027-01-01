@@ -1,7 +1,8 @@
-# Instrucciones de GitHub Copilot
+<a id="instrucciones-de-github-copilot"></a>
+# GitHub Copilot instructions
 
-<!-- Adaptación de AGENTS.md canónico; origen: edición pública inicial. -->
+<!-- Adapted from canonical AGENTS.md; source: initial public edition. -->
 
-Lee AGENTS.md del proyecto y aplícalo. Recupera solo la sección pertinente de PROJECT_STATE.md y las rutas necesarias de PROJECT_MAP.md. Las reglas locales son autónomas y prevalecen sobre la biblioteca general dentro del alcance autorizado. No cargues todas las guías ni dupliques las reglas aquí.
+Read and apply the project's AGENTS.md. Retrieve only the relevant section of PROJECT_STATE.md and necessary paths from PROJECT_MAP.md. Local rules are self-contained and prevail over the general library within authorized scope. Do not load all guides or duplicate the rules here.
 
-Si falta AGENTS.md, pide su [plantilla autónoma](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/plantillas/proyecto/AGENTS.template.md) antes de trabajo relevante; hasta tenerla no instales, fusiones, publiques, gastes, actives Actions ni hagas push. Mantén esta referencia breve; al actualizarla, verifica la revisión canónica.
+If AGENTS.md is absent, request the [self-contained template](https://github.com/Casiusxp/efficient-ai-workflows/blob/main/plantillas/proyecto/AGENTS.template.md) before significant work; until available, do not install, merge, publish, spend, trigger Actions or push. Keep this reference short; verify against the canonical revision on update.
