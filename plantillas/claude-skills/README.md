@@ -13,7 +13,7 @@ Copy the [.claude/skills](.claude/skills) directory to the target repository's r
 | `/validar` | Reuse CI and check necessary regressions |
 | `/auditar` | Audit a SHA without editing: severity-ranked findings and verdict |
 | `/relevo` | Handoff in issue/PR; if none, six-item checkpoint with previous checkpoint archived |
-| `/decision-council` | Compare three independent opinions and one anonymous review; advisory only |
+| `/decision-council` | Four independent opinions including a tool/evidence specialist, and one anonymous review; advisory only |
 | `/setup-project` | Initialize/resume coordination; confirm missing settings, no side effects until approval |
 | `/roadmap-diario` | Coordinated daily review of roadmap and GitHub Projects board, with evidence and deduplication |
 
@@ -39,7 +39,7 @@ Copia el directorio [.claude/skills](.claude/skills) a la raíz del repositorio 
 | `/validar` | Reutilizar CI y comprobar regresiones necesarias |
 | `/auditar` | Revisar un SHA sin editar: hallazgos por severidad y dictamen |
 | `/relevo` | Relevo en la issue/PR; sin ella, checkpoint de seis puntos con el anterior archivado |
-| `/decision-council` | Consejo breve de tres opiniones y revisión anónima, solo asesoramiento |
+| `/decision-council` | Cuatro opiniones independientes (especialista en herramientas/evidencia incluido) y revisión anónima, solo asesoramiento |
 | `/setup-project` | Configuración/reanudación de coordinación; sin efectos hasta aprobar |
 | `/roadmap-diario` | Revisión coordinada diaria del roadmap y tablero GitHub Projects, con evidencia y deduplicación |
 
