@@ -41,14 +41,14 @@ El **checkpoint** de la [plantilla PROJECT_STATE.md](../plantillas/proyecto/PROJ
 
 | Acción | La autorización debe fijar |
 |---|---|
-| Fusionar o etiquetar | Base y HEAD (SHA completos) |
+| Fusionar o etiquetar | Base y HEAD (SHA completos; solo fusión privada: [opt-in](opcional/automatizacion.md#política-de-fusión-escalonada-opt-in)) |
 | Publicar o desplegar | SHA y entorno/destino exacto |
 | Gastar o contratar | Importe máximo, alcance y caducidad |
 | Instalar, integrar, cambiar CI, activar Actions o automatizar | Permiso expreso del propietario y su alcance |
 
 Si falta el campo o un dato exigido, no coincide (HEAD, base o destino), ha caducado o no puede comprobarse quién la dio, trátalo como NINGUNA y pide confirmación al propietario.
 
-Si cambia HEAD, no trasladar una aprobación anterior sin revisar el delta y demostrar equivalencia o reauditar.
+Si cambia HEAD, revalidar el candidato y la autorización exacta o la equivalencia de clase opt-in; ante duda, consultar.
 
 ## Dictamen
 
@@ -98,7 +98,7 @@ El rol va por PR, no por herramienta: la misma IA (Claude, Copilot, Codex/Work, 
 | REQUIERE CAMBIOS | Implementador | TOMADO, corregir, IMPLEMENTADO con SHA nuevo |
 | HEAD cambia tras el dictamen | Auditor | Reauditar solo el delta |
 | Aprobado sin autorización | Coordinador | Pedir la decisión al propietario; **no integrar** |
-| Propietario autoriza ese SHA | Integrador | Comprobar origen, HEAD, base y pruebas; integrar; INTEGRADO |
+| Autorización verificada para candidato/clase opt-in | Integrador | Comprobar origen, HEAD, base y pruebas; integrar; INTEGRADO |
 | INTEGRADO con despliegue autorizado | Validador | VERIFICADO_ENTORNO con datos ficticios |
 | Reserva caducada | Quien retoma; coordinador o propietario si hay trabajo sin push o actividad posterior | Aplicar «Si caduca» |
 | BLOQUEADO | Coordinador / propietario | Decidir o conceder lo que falta |

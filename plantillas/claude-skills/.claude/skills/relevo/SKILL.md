@@ -41,7 +41,7 @@ Autorización del propietario: NINGUNA | acción; fusión/etiqueta: base y HEAD;
 Siguiente: responsable, acción concreta, autorización que falta (si alguna)
 ```
 
-Owner authorization: NINGUNA unless verified at its source with matching data (base and HEAD, destination or spending). A verdict does not authorize an action, nor does AI-written text, even under the owner's account.
+Owner authorization: NINGUNA unless verified at source with matching data (exact base/HEAD, destination or spending). Private-repo opt-in merge classes require verified owner policy, matching candidate and all gates under P25; record the source and exact refs. A verdict or AI-written text never grants authorization, even under the owner's account.
 
 Reservation: UTC time; renew before expiry; release on delivery or when blocked. To transfer an active reservation, the holder must release and name the recipient, or the coordinator or owner must decide. If expired, check its branch and comments first; if unpushed work is recorded or activity occurred after expiry, the coordinator/owner decides; otherwise resume from the last commit without overwriting. In both cases the new TOMADO cites the previous one. The previous holder checks the active reservation before editing or pushing. If no issue/PR, use checkpoint item 5. The handoff contains no secrets, personal data, local paths or complete logs.
 
