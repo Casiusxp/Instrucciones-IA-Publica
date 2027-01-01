@@ -14,6 +14,7 @@ Explanatory guides are available in English and Spanish; use one language. Opera
 | Handoff | [English](en/handoff.md) | [Español](../guias/relevo.md) |
 | Web and documents | [English](en/guias/consultas-web.md) | [Español](../guias/consultas-web.md) |
 | Tool selection | [English](en/guias/herramientas.md) | [Español](../guias/herramientas.md) |
+| Evidence-led development | [English](evidence-led-development.md#focused-evidence-led-development) | [Español](evidence-led-development.md#desarrollo-focalizado-basado-en-evidencia) |
 | Verification | [English](en/guias/verificacion.md) | [Español](../guias/verificacion.md) |
 | Architecture and design | [English](en/guias/opcional/arquitectura-diseno.md) | [Español](../guias/opcional/arquitectura-diseno.md) |
 | Automation | [English](en/guias/opcional/automatizacion.md) | [Español](../guias/opcional/automatizacion.md) |

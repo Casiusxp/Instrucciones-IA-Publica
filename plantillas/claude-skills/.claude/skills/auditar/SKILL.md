@@ -20,6 +20,8 @@ Deliver:
 - Verdict: REQUIERE CAMBIOS (critical or required work remains), APROBADO CON OBSERVACIONES (recommendations or limits only), or APROBADO. This does not authorize merging or publication.
 - What you did not review.
 
+P1/P2 findings block integration of this change only; other authorized non-overlapping, independent tasks may proceed within reservations and project limits. Keep roles separate; council agreement is not audit evidence.
+
 Do not edit code. Post the PR comment only if authorized.
 
 Limits: without explicit approval do not trigger or rerun Actions (including via push or PR), merge, deploy, expand permissions or incur costs.

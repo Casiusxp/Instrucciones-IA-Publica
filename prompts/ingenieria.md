@@ -14,6 +14,8 @@ Start from [FILES/DIFF/SYMBOL] and the latest handoff. Preserve approved decisio
 Record the IMPLEMENTADO handoff in the issue/PR.
 Reuse valid CI and test real code. Do not audit or deploy.
 Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
+Resolve only material ambiguity using existing requirements; do not re-ask settled questions. For a nontrivial change, give a brief plan with affected files, observable acceptance criteria, tests, scope and risks; obtain approval when required.
+For behavior changes and bugs, default to observing RED on unchanged code for the intended failure, then make the smallest GREEN change; refactor only if necessary. Preserve user changes. If RED is not viable, report why and the alternative evidence; do not force TDD on documentation-only changes.
 ~~~
 
 <a id="p08-depuración-sin-ensayo-y-error"></a>
@@ -29,6 +31,8 @@ Correct the cause, not just the message. Run a regression test and test the
 affected dependencies. If you cannot reproduce it, record what you verified
 and the blocker.
 Do not dump complete logs. After two failed fixes with the same approach, stop; continue only with new evidence.
+Use a focused experiment with one variable per hypothesis; discard it when evidence contradicts the cause. After two failed attempts with the same approach, stop and reframe from new evidence; do not launch blind suites.
+For behavior changes and bugs, default to observing RED on unchanged code for the intended failure, then make the smallest GREEN change; refactor only if necessary. Preserve user changes. If RED is not viable, report why and the alternative evidence; do not force TDD on documentation-only changes.
 ~~~
 
 <a id="p09-auditoría-independiente-sin-edición"></a>
@@ -47,6 +51,7 @@ Verdict: APROBADO / APROBADO CON OBSERVACIONES / REQUIERE CAMBIOS.
 Deliver the AUDITADO handoff (guias/relevo.md); in the response if you cannot comment.
 Do not modify code.
 Do not publish or claim tests that were not run.
+P1/P2 findings block integration of this change only; other authorized non-overlapping, independent tasks may proceed within reservations and project limits. Keep roles separate; council agreement is not audit evidence.
 ~~~
 
 <a id="p10-aplicar-correcciones-de-auditoría"></a>
@@ -62,6 +67,7 @@ Record the IMPLEMENTADO handoff: new SHA and, by ID, change, evidence and limits
 Keep the same branch if authorized.
 Do not tag.
 Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
+For behavior changes and bugs, default to observing RED on unchanged code for the intended failure, then make the smallest GREEN change; refactor only if necessary. Preserve user changes. If RED is not viable, report why and the alternative evidence; do not force TDD on documentation-only changes.
 ~~~
 
 <a id="p11-reauditoría-diferencial"></a>
@@ -92,6 +98,7 @@ regressions; expand to integration/E2E when risk requires it.
 Use an isolated environment. Record command, result, SHA,
 actual coverage and tests not run.
 Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
+After the last change, verify the affected criteria with only the tests required by the delta/risk; reuse evidence only for the same verified code/test/configuration/dependency/environment fingerprint. Report actual results and limits; never declare release-ready or publish without authorization.
 ~~~
 
 <a id="p13-auditoría-de-seguridad-focalizada"></a>

@@ -57,6 +57,7 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 
 | Need | Read only |
 |---|---|
+| Optional evidence-led development | [Focused workflow](docs/evidence-led-development.md) |
 | Development, debugging, tests, security and CI | [Quality and verification](docs/en/guias/verificacion.md) |
 | Implement, fix, audit and re-audit | [Engineering prompts](prompts/ingenieria.md) |
 | Validate, integrate, deploy and resolve conflicts | [Delivery prompts](prompts/entrega.md) |
@@ -151,6 +152,7 @@ La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se co
 
 | Necesidad | Abrir solo |
 |---|---|
+| Desarrollo basado en evidencia (opcional) | [Flujo focalizado](docs/evidence-led-development.md#desarrollo-focalizado-basado-en-evidencia) |
 | Desarrollo, depuración, tests, seguridad y CI | [Calidad y verificación](guias/verificacion.md) |
 | Implementar, corregir, auditar, reauditar | [Prompts de ingeniería](prompts/ingenieria.md) |
 | Validar, integrar, desplegar, cerrar o resolver conflictos | [Prompts de entrega](prompts/entrega.md) |
