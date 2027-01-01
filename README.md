@@ -38,6 +38,7 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 | New project instructions | [Project AGENTS.md](plantillas/proyecto/AGENTS.template.md) |
 | Current state and next task | [PROJECT_STATE.md](plantillas/proyecto/PROJECT_STATE.md) |
 | Phased roadmap and versioned diagram | [ROADMAP.md](plantillas/proyecto/ROADMAP.md) |
+| Daily roadmap and GitHub Projects review | [roadmap-diario skill](plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md) |
 | File map and entry points | [PROJECT_MAP.md](plantillas/proyecto/PROJECT_MAP.md) |
 | Task queue and decisions | [TODO.md](plantillas/proyecto/TODO.md) · [DECISIONS.md](plantillas/proyecto/DECISIONS.md) |
 
@@ -104,6 +105,7 @@ La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se co
 | Instrucciones de un proyecto nuevo | [AGENTS.md de proyecto](plantillas/proyecto/AGENTS.template.md) |
 | Estado y siguiente tarea | [PROJECT_STATE.md](plantillas/proyecto/PROJECT_STATE.md) |
 | Hoja de ruta por fases y diagrama versionado | [ROADMAP.md](plantillas/proyecto/ROADMAP.md) |
+| Revisión diaria conjunta roadmap y GitHub Projects | [Skill roadmap-diario](plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md) |
 | Mapa de archivos y puntos de entrada | [PROJECT_MAP.md](plantillas/proyecto/PROJECT_MAP.md) |
 | Cola de tareas y decisiones | [TODO.md](plantillas/proyecto/TODO.md) · [DECISIONS.md](plantillas/proyecto/DECISIONS.md) |
 
