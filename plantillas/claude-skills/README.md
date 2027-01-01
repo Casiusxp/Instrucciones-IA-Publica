@@ -2,10 +2,10 @@
 
 [Español](#skills-manuales-para-claude-code)
 
-Five short procedures with manual activation: `/retomar`, `/validar`, `/auditar`, `/relevo` and `/roadmap-diario`.
+Six short procedures with manual activation: `/retomar`, `/validar`, `/auditar`, `/relevo`, `/roadmap-diario` and `/setup-project`.
 
 ## Installation in the project
-Copy the [.claude/skills](.claude/skills) directory to the target repository's root without overwriting customizations. Keep `AGENTS.md` and `PROJECT_STATE.md` as references; do not create another status file. Work on a branch and verify CI triggers before publishing changes. Open a new Claude Code session in the remote environment and check that it recognizes all five commands. No build or Actions run is necessary to verify recognition.
+Copy the [.claude/skills](.claude/skills) directory to the target repository's root without overwriting customizations. Keep `AGENTS.md` and `PROJECT_STATE.md` as references; do not create another status file. Work on a branch and verify CI triggers before publishing changes. Open a new Claude Code session in the remote environment and check that it recognizes all six commands. No build or Actions run is necessary to verify recognition.
 
 | Command | Purpose |
 |---|---|
@@ -13,9 +13,10 @@ Copy the [.claude/skills](.claude/skills) directory to the target repository's r
 | `/validar` | Reuse CI and check necessary regressions |
 | `/auditar` | Audit a SHA without editing: severity-ranked findings and verdict |
 | `/relevo` | Handoff in issue/PR; if none, six-item checkpoint with previous checkpoint archived |
+| `/setup-project` | Initialize/resume coordination; confirm missing settings, no side effects until approval |
 | `/roadmap-diario` | Coordinated daily review of roadmap and GitHub Projects board, with evidence and deduplication |
 
-All five have `disable-model-invocation: true`. Do not install simultaneously account-level or personal versions with identical names if strictly manual activation must be retained. The rules grant no permissions and guarantee no particular savings. See [official Claude Code documentation](https://code.claude.com/docs/en/skills).
+All six have `disable-model-invocation: true`. Do not install simultaneously account-level or personal versions with identical names if strictly manual activation must be retained. The rules grant no permissions and guarantee no particular savings. See [official Claude Code documentation](https://code.claude.com/docs/en/skills).
 
 The roadmap skill is portable as Markdown: if another agent supports Agent Skills, install just its folder at the documented compatible path (e.g. `.agents/skills/` for some clients) after approval; otherwise apply the guide directly when resuming. Do not depend on a ChatGPT task or treat the skill as a scheduler. Do not copy two identically named versions at once. Check actual activation and compatibility before use.
 
@@ -26,10 +27,10 @@ Adapted from this library's general procedures and practical experience. The `re
 
 # Skills manuales para Claude Code
 
-Cinco procedimientos breves, con activación manual: `/retomar`, `/validar`, `/auditar`, `/relevo` y `/roadmap-diario`.
+Seis procedimientos breves, con activación manual: `/retomar`, `/validar`, `/auditar`, `/relevo`, `/roadmap-diario` y `/setup-project`.
 
 ## Instalación en el proyecto
-Copia el directorio [.claude/skills](.claude/skills) a la raíz del repositorio destino, sin sobrescribir personalizaciones. Conserva `AGENTS.md` y `PROJECT_STATE.md` como referencias; no crees otro estado. Trabaja en una rama y verifica los disparadores de CI antes de publicar cambios. Abre una sesión nueva de Claude Code en el entorno remoto y comprueba que reconoce los cinco comandos. No es preciso compilar ni ejecutar Actions para verificar el reconocimiento.
+Copia el directorio [.claude/skills](.claude/skills) a la raíz del repositorio destino, sin sobrescribir personalizaciones. Conserva `AGENTS.md` y `PROJECT_STATE.md` como referencias; no crees otro estado. Trabaja en una rama y verifica los disparadores de CI antes de publicar cambios. Abre una sesión nueva de Claude Code en el entorno remoto y comprueba que reconoce los seis comandos. No es preciso compilar ni ejecutar Actions para verificar el reconocimiento.
 
 | Comando | Propósito |
 |---|---|
@@ -37,9 +38,10 @@ Copia el directorio [.claude/skills](.claude/skills) a la raíz del repositorio 
 | `/validar` | Reutilizar CI y comprobar regresiones necesarias |
 | `/auditar` | Revisar un SHA sin editar: hallazgos por severidad y dictamen |
 | `/relevo` | Relevo en la issue/PR; sin ella, checkpoint de seis puntos con el anterior archivado |
+| `/setup-project` | Configuración/reanudación de coordinación; sin efectos hasta aprobar |
 | `/roadmap-diario` | Revisión coordinada diaria del roadmap y tablero GitHub Projects, con evidencia y deduplicación |
 
-Las cinco tienen `disable-model-invocation: true`. No instales simultáneamente versiones homónimas de cuenta o personales si necesitas conservar la activación estrictamente manual. Las reglas no conceden permisos ni garantizan un ahorro concreto. Consulta la [documentación oficial de Claude Code](https://code.claude.com/docs/en/skills).
+Las seis tienen `disable-model-invocation: true`. No instales simultáneamente versiones homónimas de cuenta o personales si necesitas conservar la activación estrictamente manual. Las reglas no conceden permisos ni garantizan un ahorro concreto. Consulta la [documentación oficial de Claude Code](https://code.claude.com/docs/en/skills).
 
 La nueva skill de roadmap es portable como Markdown: si el otro agente admite Agent Skills, instalar solo su carpeta en la ruta compatible documentada (p. ej. `.agents/skills/` en algunos clientes), previa autorización; si no, aplicar la guía directamente al retomar. No depender de una tarea ChatGPT ni considerar la skill un scheduler. No copiar a la vez dos versiones homónimas. Verificar activación y compatibilidad real antes de usarla.
 

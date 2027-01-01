@@ -134,7 +134,7 @@ When recording status in a commit, distinguish the validated code commit from th
 
 ## Project coordination
 
-Flexible assignment: any AI with verified access coordinates, develops, audits or integrates according to the [roles](#roles). Project-specific data belongs in `docs/CONTINUIDAD_MULTI_IA.md`:
+Flexible assignment: any AI with verified access coordinates, develops, audits or integrates according to the [roles](#roles). Project data: [setup record](../project-setup.md) in `docs/CONTINUIDAD_MULTI_IA.md`. Legacy reference only:
 ```text
 Fuente de verdad: [REPO Y RAMAS]
 Responsables: [COORDINACIÓN], [DESARROLLO], [AUDITORÍA INDEPENDIENTE], [INTEGRACIÓN/DESPLIEGUE]

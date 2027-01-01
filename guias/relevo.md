@@ -132,7 +132,7 @@ Al registrar estado en un commit, distingue el commit de código validado del co
 
 ## Coordinación del proyecto
 
-Reparto flexible: cualquier IA con acceso verificado coordina, desarrolla, audita o integra según los [roles](#roles). Los datos propios van en `docs/CONTINUIDAD_MULTI_IA.md`:
+Reparto flexible: cualquier IA con acceso verificado coordina, desarrolla, audita o integra según los [roles](#roles). Los datos propios van en `docs/CONTINUIDAD_MULTI_IA.md`. El [registro de configuración](../docs/project-setup.md#configuración-del-proyecto-y-coordinación-segura) sustituye los datos anteriores únicamente tras aprobación. El formato siguiente es referencia de compatibilidad; no se mantiene como segundo registro:
 
 ```text
 Fuente de verdad: [REPO Y RAMAS]

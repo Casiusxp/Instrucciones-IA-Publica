@@ -14,6 +14,7 @@ https://github.com/Casiusxp/efficient-ai-workflows at commit [FULL SHA], not mai
 Inspect the existing structure selectively and adapt the templates
 AGENTS.md, PROJECT_STATE.md, PROJECT_MAP.md, TODO.md and DECISIONS.md
 only where missing or necessary. Do not duplicate existing documents.
+Use docs/CONTINUIDAD_MULTI_IA.md as the sole assignment record. Read it first; extract verified legacy prose/table fields without rewriting; show a summary and ask only missing details in five groups: owner/roles/fallbacks, repo/return channel, permissions/cost, test environments/checks/gates, existing triggers/reservations. Propose the eaiw-project-setup/1 record using plantillas/CONTINUIDAD_MULTI_IA.md; do not write or change it until owner confirms. For one AI, unavailable independent roles remain null and gates pending. Never guess identities or treat configuration as approval. A2A is optional: each AI securely authenticates its own session, verifies authorized private mailbox access, starts from task link or existing manual method, and demonstrates a correlated authored round trip before enabling; no shared credentials, login automation or direct server. Use /setup-project or docs/project-setup.md for the procedure.
 Define modules, acceptance criteria, limits and the first pending task.
 Do not develop features yet, change architecture or publish.
 Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
