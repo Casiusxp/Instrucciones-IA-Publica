@@ -15,6 +15,7 @@ Apply these rules in the authorized project, the source of requirements/status. 
 
 <a id="inicio"></a>
 ## Start
+- Read approved role assignments in docs/CONTINUIDAD_MULTI_IA.md; if missing, use P01; never infer authority.
 - Identify objective, repo, branch, HEAD, PR/issue, scope; verify access. Never invent reads, tests or results.
 - Reserve: comment `Etapa: TOMADO` in issue/PR (if none, checkpoint item 5): assignee, paths, expiry `AAAA-MM-DD HH:MM UTC` (24 h unless specified). Before editing check others' active reservations/open PRs: if they cover those paths, report and do not edit; otherwise publish if permitted and reread: first prevails. Without visible publication no reservation (deliver it and report); edit only on explicit coordinator/owner assignment for those paths or an authorized draft PR showing them; otherwise wait.
 - Renew before expiry; release on delivery/blocking. Active: only holder (release and name recipient), coordinator or owner can transfer. Expired: check branch/comments; if unpushed work or later activity, coordinator/owner decides; otherwise resume last commit without overwriting. New TOMADO cites previous; never two active. Previous holder checks active reservation before editing/pushing.
