@@ -10,6 +10,7 @@ Explanatory guides are available in English and Spanish; use one language. Opera
 |---|---|---|
 | Efficiency | [English](en/efficiency.md) | [Español](../guias/eficiencia.md) |
 | Project setup and secure AI coordination | [English](project-setup.md#project-setup-and-secure-ai-coordination) | [Español](project-setup.md#configuración-del-proyecto-y-coordinación-segura) |
+| Decision council | [English](decision-council.md#lightweight-decision-council) | [Español](decision-council.md#consejo-de-decisión-ligero) |
 | Handoff | [English](en/handoff.md) | [Español](../guias/relevo.md) |
 | Web and documents | [English](en/guias/consultas-web.md) | [Español](../guias/consultas-web.md) |
 | Tool selection | [English](en/guias/herramientas.md) | [Español](../guias/herramientas.md) |
@@ -30,7 +31,7 @@ Explanatory guides are available in English and Spanish; use one language. Opera
 - Prompts: [General](../prompts/general.md), [Engineering](../prompts/ingenieria.md), [Delivery](../prompts/entrega.md).
 - Project templates: [Project state](../plantillas/proyecto/PROJECT_STATE.md), [Project map](../plantillas/proyecto/PROJECT_MAP.md), [Roadmap](../plantillas/proyecto/ROADMAP.md), [Task queue](../plantillas/proyecto/TODO.md), [Decisions](../plantillas/proyecto/DECISIONS.md), [Coordination](../plantillas/CONTINUIDAD_MULTI_IA.md).
 - Adapters: [Claude](../plantillas/adaptadores/CLAUDE.template.md), [Copilot](../plantillas/adaptadores/copilot-instructions.md).
-- Skills: [Setup project](../plantillas/claude-skills/.claude/skills/setup-project/SKILL.md), [Resume](../plantillas/claude-skills/.claude/skills/retomar/SKILL.md), [Validate](../plantillas/claude-skills/.claude/skills/validar/SKILL.md), [Audit](../plantillas/claude-skills/.claude/skills/auditar/SKILL.md), [Handoff](../plantillas/claude-skills/.claude/skills/relevo/SKILL.md), [Daily roadmap](../plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md).
+- Skills: [Decision council](../plantillas/claude-skills/.claude/skills/decision-council/SKILL.md), [Setup project](../plantillas/claude-skills/.claude/skills/setup-project/SKILL.md), [Resume](../plantillas/claude-skills/.claude/skills/retomar/SKILL.md), [Validate](../plantillas/claude-skills/.claude/skills/validar/SKILL.md), [Audit](../plantillas/claude-skills/.claude/skills/auditar/SKILL.md), [Handoff](../plantillas/claude-skills/.claude/skills/relevo/SKILL.md), [Daily roadmap](../plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md).
 
 Historical paths continue to resolve. The old guides `guias/continuidad.md`, `guias/protocolo-multi-ia.md`, `guias/herramientas-recomendadas.md`, `guias/arquitectura-diseno.md` and `guias/markitdown.md` also have English equivalents under `docs/en/guias/`; prefer the current guides above rather than redirects. Legacy copyable template paths are synchronized with their English originals.
 
