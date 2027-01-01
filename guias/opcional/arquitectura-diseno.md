@@ -75,3 +75,7 @@ El [prompt de auditoría visual en inglés](../../docs/en/guias/opcional/arquite
 ## Criterio de aceptación de las herramientas
 
 Documentar la utilidad medida, no solo la instalación: EGM debe detectar riesgos no cubiertos por la revisión habitual a una cuota razonable; 21st.dev debe aportar opciones visuales utilizables con menos cambios y sin gastos. Unslop debe mejorar una pantalla concreta sin romper su identidad, accesibilidad ni flujos. Si una herramienta no aporta valor, continuar con Muse o el proceso de diseño actual. Desactivar o no activar complementos superfluos. Consultado 27/12/2026; comprobar versiones, permisos y coste vigentes antes de cada piloto. Esta guía no configura ni instala servicios.
+
+## Referencias DESIGN.md (opcional)
+
+[Awesome DESIGN.md y plantilla portable](../../docs/design-reference.md#español): referencia opcional para documentar un diseño propio, sin copiar marcas ni activos, usar Pro o sustituir un diseño aprobado. Complementa Frontend Design, Android Skills y Stitch; no requiere instalación ni coste.

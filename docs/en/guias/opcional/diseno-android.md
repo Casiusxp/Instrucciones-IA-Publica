@@ -29,3 +29,7 @@ Fictitious case: a sports set recording screen (weight with decimal comma, wheel
 | Stitch | Real web generation: one screen and design system; panel before 0/400, after 8/400 daily credits at that time (2% of that quota, no purchase; does not guarantee future pricing). Preview DOM 390 px, scrollWidth 390; 7/7 measured buttons ≥48×48 px, roles/labels present and visual mockup inspected. Keyboard could not be activated within the canvas; 320 px, error/IME and persistence unvalidated. Proposal includes different wheel increments and an unrequested weight range: **design reference only**, not production-ready code. MCP not tested. Do not publish the mockup or its private links in public guides. |
 
 The test compares a synthetic fixture against explicit criteria; it does not measure agent productivity or production app quality. Confirm with real QA before integrating a UI change. Do not automate use of these tools or install all three by default: combine according to need and quota.
+
+## Optional DESIGN.md references
+
+[Awesome DESIGN.md and portable template](../../../../docs/design-reference.md): optional reference for documenting an original design, without copying branding/assets, using Pro or replacing an approved design. Complements Frontend Design, Android Skills and Stitch; no installation or cost required.

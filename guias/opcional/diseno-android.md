@@ -29,3 +29,7 @@ Caso ficticio: pantalla de registro de una serie deportiva (peso con coma decima
 | Stitch | Generación web real: una pantalla y sistema de diseño; panel antes 0/400, después 8/400 créditos diarios en ese momento (2% de esa cuota, sin compra; no garantiza tarifa futura). DOM de preview 390 px, scrollWidth 390; 7/7 botones medidos ≥48×48 px, roles/labels presentes y maqueta visual inspeccionada. No se pudo activar el teclado dentro del canvas; 320 px, error/IME y persistencia sin validar. La propuesta incluye pasos de rueda distintos y un rango de peso no solicitado: **solo referencia de diseño**, no código listo para producción. MCP no probado. No publicar la maqueta ni sus enlaces privados en guías públicas. |
 
 La prueba compara una fixture sintética con criterios explícitos, no mide productividad del agente ni la calidad de una app de producción. Confirmar con QA real antes de integrar un cambio de interfaz. No automatizar el uso de estas herramientas ni instalar las tres por defecto: combinar según necesidad y cuota.
+
+## Referencias DESIGN.md (opcional)
+
+[Awesome DESIGN.md y plantilla portable](../../docs/design-reference.md#español): referencia opcional para documentar un diseño propio, sin copiar marcas ni activos, usar Pro o sustituir un diseño aprobado. Complementa Frontend Design, Android Skills y Stitch; no requiere instalación ni coste.
