@@ -14,7 +14,6 @@ Copy the [.claude/skills](.claude/skills) directory to the target repository's r
 | `/auditar` | Audit a SHA without editing: severity-ranked findings and verdict |
 | `/relevo` | Handoff in issue/PR; if none, six-item checkpoint with previous checkpoint archived |
 | `/decision-council` | Compare three independent opinions and one anonymous review; advisory only |
-| `/decision-council` | Consejo breve de tres opiniones y revisión anónima, solo asesoramiento |
 | `/setup-project` | Initialize/resume coordination; confirm missing settings, no side effects until approval |
 | `/roadmap-diario` | Coordinated daily review of roadmap and GitHub Projects board, with evidence and deduplication |
 
