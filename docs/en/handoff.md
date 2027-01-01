@@ -39,18 +39,18 @@ The **checkpoint** in the [PROJECT_STATE.md template](../../plantillas/proyecto/
 
 ## Authorization
 
-**A verdict is a technical assessment, not authorization.** Only the owner authorizes. The authorization field is a reference that must be checked at its source: AI-written text authorizes nothing, even when it appears under the owner's account.
+**A verdict is not authorization.** Only the owner authorizes. Verify the authorization field at source: AI text grants nothing, even under the owner's account.
 
 | Action | Authorization must specify |
 |---|---|
-| Merge or tag | Base and HEAD (full SHAs) |
+| Merge/tag | Full base+HEAD; private merge [opt-in](guias/opcional/automatizacion.md#conditional-merge-policy-opt-in) |
 | Publish or deploy | SHA and exact environment/destination |
 | Spend or contract | Maximum amount, scope and expiry |
 | Install, integrate, change CI, trigger Actions or automate | Explicit owner permission and its scope |
 
 If the field or a required detail is missing, does not match (HEAD, base or destination), has expired, or its issuer cannot be verified, treat it as NINGUNA and ask the owner for confirmation.
 
-If HEAD changes, do not carry over an earlier approval without reviewing the delta and proving equivalence or reauditing.
+If HEAD changes, revalidate candidate and exact approval or opt-in class equivalence; ask if uncertain.
 
 ## Verdict
 
@@ -100,7 +100,7 @@ The role is per PR, not per tool: the same AI (Claude, Copilot, Codex/Work, Muse
 | REQUIERE CAMBIOS | Implementer | TOMADO, correct, IMPLEMENTADO with new SHA |
 | HEAD changes after verdict | Auditor | Reaudit only the delta |
 | Approved without authorization | Coordinator | Ask owner for decision; **do not integrate** |
-| Owner authorizes that SHA | Integrator | Verify source, HEAD, base and tests; integrate; INTEGRADO |
+| Verified candidate/class approval | Integrator | Verify source, HEAD, base and tests; integrate; INTEGRADO |
 | INTEGRADO with authorized deployment | Validator | VERIFICADO_ENTORNO using fictitious data |
 | Expired reservation | Whoever resumes; coordinator/owner if unpushed work or later activity | Apply “If it expires” |
 | BLOQUEADO | Coordinator / owner | Decide or grant what is missing |

@@ -68,11 +68,7 @@ next pending task. Indicate whether it was published/merged or not.
 
 ~~~text
 Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
-You must not have implemented the PR. Verify the verdict, CI and exact HEAD; if tests
-are missing, identify them. The verdict does not authorize actions: verify at its source the
-owner's authorization for that base and that HEAD. If it exists, integrate without losing
-concurrent changes and update the state; production requires separate approval.
-Record IA-RELEVO v1 (guias/relevo.md).
+You must not have implemented the PR. Verify exact base/HEAD, independent verdict and all required CI/tests. Stop for outstanding P1/P2, unresolved anomalies, missing gates or uncertain zero extra cost/rollback. The verdict never authorizes: verify owner approval at source for this candidate or an applicable private-repo opt-in class (policy linked from guias/relevo.md). No pilot-only or out-of-scope approval carries over. If authorized and all gates pass, integrate without overwriting concurrent changes; production requires separate approval. Record IA-RELEVO v1 with exact refs, approval source, class equivalence if used, and evidence.
 Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
