@@ -6,7 +6,7 @@
 
 **Make AI-assisted projects more efficient without compromising quality or safety.** A reusable library of instructions, procedures, prompts and templates for coordinating coding agents and other AI assistants across projects. The goal is to maximize quality while minimizing unnecessary token, quota, time and compute consumption—not to skip essential verification.
 
-Works as a provider-neutral playbook for tools such as Claude Code, Codex and GitHub Copilot. The canonical guides and templates are in Spanish. The essential rules, efficiency guide and handoff procedure now have English translations; this README offers navigation in both languages.
+Works as a provider-neutral playbook for tools such as Claude Code, Codex and GitHub Copilot. Operational instructions, prompts, templates and skills are written in English only. Explanatory documentation is available in English and Spanish; use the relevant language rather than reading both. Protocol keys and legacy paths remain stable.
 
 ## Start here
 
@@ -16,13 +16,15 @@ If your project already has instructions, ask your agent to apply its local AGEN
 
 Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template.md) into a project so it can work without access to this library. When a procedure is needed, provide only the relevant section. A link does not grant permissions.
 
-**New here?** Read the [five-minute fictional walkthrough](docs/en/quickstart-example.md) or start with the English [essential rules](docs/en/AGENTS.md), [efficiency guide](docs/en/efficiency.md) and [handoff procedure](docs/en/handoff.md). The Spanish source remains canonical.
+**New here?** Read the [five-minute fictional walkthrough](docs/en/quickstart-example.md) or start with the English [essential rules](AGENTS.md), [efficiency guide](docs/en/efficiency.md) and [handoff procedure](docs/en/handoff.md). AGENTS.md is the canonical English instruction file.
 
 ## The workflow
 
 ![Five stages: Plan, Implement, Audit, Validate, Handoff](assets/eaiw-workflow.svg)
 
 **Plan → Implement → Audit → Validate → Handoff.** Use the relevant stage only; independent audit, verified evidence and the owner's authorization remain separate requirements. No workflow step grants permission to merge, publish, spend or trigger CI.
+
+[Complete language index](docs/LANGUAGES.md) · [Spanish index](#índice-de-consulta-selectiva)
 
 ## What is included
 
@@ -31,7 +33,7 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 | Need | Read only |
 |---|---|
 | Core operating rules and project start | [AGENTS.md](AGENTS.md) |
-| Reduce token waste and recover context | [Efficiency strategy](guias/eficiencia.md) |
+| Reduce token waste and recover context | [Efficiency strategy](docs/en/efficiency.md) |
 | Start, resume or switch AI assistants; general tasks | [General prompts](prompts/general.md) |
 | Manual Claude Code skills | [Claude skills template](plantillas/claude-skills/README.md) |
 | Configure Copilot or Claude Code | [Copilot](plantillas/adaptadores/copilot-instructions.md) · [CLAUDE.md](plantillas/adaptadores/CLAUDE.template.md) |
@@ -43,8 +45,8 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 
 | Need | Read only |
 |---|---|
-| Structure projects, handoffs and AI coordination | [Handoff procedure](guias/relevo.md) |
-| Reduce manual intervention and automate stages | [Automation](guias/opcional/automatizacion.md) |
+| Structure projects, handoffs and AI coordination | [Handoff procedure](docs/en/handoff.md) |
+| Reduce manual intervention and automate stages | [Automation](docs/en/guias/opcional/automatizacion.md) |
 | Phased roadmap and versioned diagram | [ROADMAP.md](plantillas/proyecto/ROADMAP.md) |
 | Daily roadmap and GitHub Projects review | [roadmap-diario skill](plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md) |
 | Task queue and decisions | [TODO.md](plantillas/proyecto/TODO.md) · [DECISIONS.md](plantillas/proyecto/DECISIONS.md) |
@@ -53,7 +55,7 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 
 | Need | Read only |
 |---|---|
-| Development, debugging, tests, security and CI | [Quality and verification](guias/verificacion.md) |
+| Development, debugging, tests, security and CI | [Quality and verification](docs/en/guias/verificacion.md) |
 | Implement, fix, audit and re-audit | [Engineering prompts](prompts/ingenieria.md) |
 | Validate, integrate, deploy and resolve conflicts | [Delivery prompts](prompts/entrega.md) |
 
@@ -61,13 +63,13 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 
 | Need | Read only |
 |---|---|
-| Tool selection and code reduction | [Tools](guias/herramientas.md) |
-| Architectural decisions and visual design | [Architecture and design](guias/opcional/arquitectura-diseno.md) |
-| Android or hybrid app UI | [Android design: Frontend Design, Android Skills and Stitch](guias/opcional/diseno-android.md) |
-| Technical illustration and visual verification | [Blender + AI finish](guias/opcional/ilustracion-tecnica.md) |
-| Photo editing, preserve people | [Background-only editing](guias/opcional/edicion-fotografica.md) |
-| Web research, external credits and document extraction | [Web search optimization](guias/consultas-web.md) |
-| Extract PDF, Word, Excel and HTML | [MarkItDown and Stirling PDF](guias/opcional/markitdown.md) |
+| Tool selection and code reduction | [Tools](docs/en/guias/herramientas.md) |
+| Architectural decisions and visual design | [Architecture and design](docs/en/guias/opcional/arquitectura-diseno.md) |
+| Android or hybrid app UI | [Android design: Frontend Design, Android Skills and Stitch](docs/en/guias/opcional/diseno-android.md) |
+| Technical illustration and visual verification | [Blender + AI finish](docs/en/guias/opcional/ilustracion-tecnica.md) |
+| Photo editing, preserve people | [Background-only editing](docs/en/guias/opcional/edicion-fotografica.md) |
+| Web research, external credits and document extraction | [Web search optimization](docs/en/guias/consultas-web.md) |
+| Extract PDF, Word, Excel and HTML | [MarkItDown and Stirling PDF](docs/en/guias/opcional/markitdown.md) |
 
 ## Use it in your project
 
@@ -104,7 +106,7 @@ Biblioteca de reglas, procedimientos y prompts reutilizables para coordinar proy
 
 En un proyecto que ya tiene reglas basta pedir «Aplica el AGENTS.md local» y dar la tarea. Para arrancar uno sin reglas, con acceso autorizado a GitHub:
 
-> Consulta https://github.com/Casiusxp/efficient-ai-workflows en el commit [SHA COMPLETO]. Lee únicamente AGENTS.md y el apartado del índice que corresponda a mi tarea. Aplica estas instrucciones en [REPOSITORIO/PROYECTO]. Recupera el estado actual allí; no reconstruyas el contexto desde chats anteriores. Tarea: [OBJETIVO CONCRETO]. No amplíes alcance ni generes gastos sin autorización.
+Utiliza el [prompt de arranque en inglés](#start-here). Las instrucciones operativas se mantienen únicamente en inglés para evitar duplicar contexto; las guías explicativas están en ambos idiomas.
 
 La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se copia al proyecto para trabajar incluso sin acceso a esta biblioteca pública. Si hace falta un procedimiento, facilita solo ese bloque. Un enlace no concede permisos.
 
@@ -113,6 +115,8 @@ La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se co
 ## Flujo de trabajo
 
 **Planificar → Implementar → Auditar → Validar → Relevar.** Usa solo la etapa pertinente. Auditoría independiente, evidencia verificada y autorización del propietario son requisitos distintos; ninguna etapa permite fusionar, publicar, gastar o activar CI por sí sola. [Diagrama del flujo](#the-workflow).
+
+[Índice completo de idiomas](docs/LANGUAGES.md) · [Índice en inglés](#what-is-included)
 
 ## Índice de consulta selectiva
 

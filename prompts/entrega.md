@@ -1,94 +1,102 @@
-# Prompts: integración, publicación y cierre
+# Prompts: integration, publication and closure
+<a id="prompts-integración-publicación-y-cierre"></a>
 
-## P15. Preparar una PR sin fusionar
+<a id="p15-preparar-una-pr-sin-fusionar"></a>
+## P15. Prepare a PR without merging
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Repositorio: [REPO]. Rama: [RAMA]. Objetivo: [TAREA].
-Comprueba HEAD, base, diff y estado de CI. Verifica que solo se incluyan
-los cambios autorizados.
-Actualiza documentación pertinente y registra relevo IMPLEMENTADO en la
-issue/PR (guias/relevo.md), sin editar PROJECT_STATE.md en la rama de tarea.
-Crea commit descriptivo y PR solo si se autorizan. Presenta resumen, resultados
-de pruebas y bloqueos.
-No despliegues ni etiquetes estable.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Repository: [REPO]. Branch: [BRANCH]. Objective: [TASK].
+Check HEAD, base, diff and CI status. Verify that only authorized
+changes are included.
+Update relevant documentation and record the IMPLEMENTADO handoff in the
+issue/PR (guias/relevo.md), without editing PROJECT_STATE.md in the task branch.
+Create a descriptive commit and PR only if authorized. Present summary, test
+results and blockers.
+Do not deploy or tag as stable.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P16. Resolver conflicto sin perder trabajo
+<a id="p16-resolver-conflicto-sin-perder-trabajo"></a>
+## P16. Resolve a conflict without losing work
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Resuelve únicamente el conflicto de [PR/RAMA] con [BASE].
-Comprueba ambas revisiones y conserva los cambios legítimos de otros agentes.
-Identifica archivos en conflicto; conserva ambas notas de PROJECT_STATE.md
-si hay PR paralelas, archiva lo resuelto y mantén la siguiente tarea vigente.
-Verifica el diff final respecto a cada padre.
-Reutiliza CI solo si el código/configuración son equivalentes; prueba lo afectado.
-No sobrescribas trabajo ajeno ni fusiones en la rama principal.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Resolve only the conflict between [PR/BRANCH] and [BASE].
+Check both revisions and preserve other agents' legitimate changes.
+Identify conflicting files; preserve both notes in PROJECT_STATE.md
+if there are parallel PRs, archive resolved items and keep the current next task.
+Verify the final diff against each parent.
+Reuse CI only if the code/configuration are equivalent; test affected areas.
+Do not overwrite others' work or merge into the main branch.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P17. Desplegar exclusivamente en el entorno autorizado
+<a id="p17-desplegar-exclusivamente-en-el-entorno-autorizado"></a>
+## P17. Deploy exclusively to the authorized environment
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Publica únicamente [REPO/RAMA/SHA] en [URL/ENTORNO EXACTO], cuando esté autorizado.
-Verifica el commit, la CI, la identidad de alojamiento y la separación de datos
-entre pruebas y producción. No cambies otras bases de datos, dominios,
-ramas, credenciales ni sitios.
-Tras desplegar comprueba el SHA/versión realmente servida y el flujo principal.
-Informa de URL, evidencia, limitaciones y validación del usuario pendiente.
-Ante bloqueo, no crees otro sitio ni reduzcas controles sin autorización.
-No fusiones ni etiquetes estable. La autorización debe fijar ese SHA y entorno/destino.
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Publish only [REPO/BRANCH/SHA] to [EXACT URL/ENVIRONMENT], when authorized.
+Verify the commit, CI, hosting identity and data separation
+between testing and production. Do not change other databases, domains,
+branches, credentials or sites.
+After deploying, check the actual SHA/version served and the main flow.
+Report URL, evidence, limitations and pending user validation.
+If blocked, do not create another site or reduce controls without authorization.
+Do not merge or tag as stable. Authorization must specify that SHA and environment/destination.
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P18. Cierre de tarea y actualización de mapa
+<a id="p18-cierre-de-tarea-y-actualización-de-mapa"></a>
+## P18. Close the task and update the map
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Revisa solo el diff y resultados de la tarea [ID].
-Registra el relevo en la issue/PR. Si ya está integrada o no tiene issue/PR,
-actualiza el checkpoint único de PROJECT_STATE.md (guias/relevo.md). Sin
-permiso de escritura, entrégalo en la respuesta.
-Actualiza mapa, TODO o decisiones solo si cambió información pertinente.
-No repitas los análisis. Conserva referencias verificables.
-Informe final: cambios o hallazgos; pruebas y resultados; incidencias o bloqueos;
-siguiente tarea pendiente. Indica si se publicó/fusionó o no.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Review only the diff and results of task [ID].
+Record the handoff in the issue/PR. If already integrated or there is no issue/PR,
+update the single PROJECT_STATE.md checkpoint (guias/relevo.md). Without
+write permission, deliver it in the response.
+Update the map, TODO or decisions only if relevant information changed.
+Do not repeat analyses. Preserve verifiable references.
+Final report: changes or findings; tests and results; issues or blockers;
+next pending task. Indicate whether it was published/merged or not.
 ~~~
 
-## P25. Integrar una PR autorizada
+<a id="p25-integrar-una-pr-autorizada"></a>
+## P25. Integrate an authorized PR
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-No debes haber implementado la PR. Verifica dictamen, CI y HEAD exactos; si faltan
-pruebas, indica cuáles. El dictamen no autoriza: comprueba en su origen la
-autorización del propietario para esa base y ese HEAD. Si la hay, integra sin perder cambios
-concurrentes y actualiza el estado; producción requiere aprobación aparte.
-Registra IA-RELEVO v1 (guias/relevo.md).
-Sin autorización expresa del propietario no fusiones, publiques, gastes ni actives o relances Actions (tampoco mediante push o PR); nunca hagas force push. No expongas secretos ni datos personales; prueba con datos ficticios.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+You must not have implemented the PR. Verify the verdict, CI and exact HEAD; if tests
+are missing, identify them. The verdict does not authorize actions: verify at its source the
+owner's authorization for that base and that HEAD. If it exists, integrate without losing
+concurrent changes and update the state; production requires separate approval.
+Record IA-RELEVO v1 (guias/relevo.md).
+Without explicit owner authorization, do not merge, publish, spend, or trigger or rerun Actions (including via push or PR); never force-push. Do not expose secrets or personal data; test with fictitious data.
 ~~~
 
-## P26. Coordinar sin repetir trabajo
+<a id="p26-coordinar-sin-repetir-trabajo"></a>
+## P26. Coordinate without repeating work
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Consulta solo el estado y los relevos nuevos. Si hace falta una decisión, presenta
-opciones; si hay una etapa autorizada pendiente, prepara la siguiente asignación.
-No repitas informes ni pruebas.
-Coordinar no autoriza: no fusiones, publiques ni gastes.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Consult only the current state and new handoffs. If a decision is needed, present
+options; if an authorized stage is pending, prepare the next assignment.
+Do not repeat reports or tests.
+Coordination does not grant authorization: do not merge, publish or spend.
 ~~~
 
-## P19. Validación funcional antes de declarar estable
+<a id="p19-validación-funcional-antes-de-declarar-estable"></a>
+## P19. Functional validation before declaring stable
 
 ~~~text
-Requiere el AGENTS.md local autónomo; si falta, para y aplica antes P01.
-Revisa [VERSIÓN/COMMIT/ENTORNO] contra [CRITERIOS DE ACEPTACIÓN].
-Confirma primero que el entorno sirve la revisión correcta y que las pruebas
-vigentes cubren el código. Valida flujos reales, responsive, persistencia
-y regresiones según los requisitos, sin tocar datos reales sin permiso.
-Separa validación automática, navegador emulado y dispositivo físico.
-Lista verificaciones pendientes del usuario. No etiquetes estable ni publiques
-en producción hasta aprobación expresa.
+Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
+Review [VERSION/COMMIT/ENVIRONMENT] against [ACCEPTANCE CRITERIA].
+First confirm that the environment serves the correct revision and that current
+tests cover the code. Validate real flows, responsive behavior, persistence
+and regressions according to requirements, without touching real data without permission.
+Separate automated validation, emulated browser and physical device.
+List pending user checks. Do not tag as stable or publish to
+production until expressly approved.
 ~~~

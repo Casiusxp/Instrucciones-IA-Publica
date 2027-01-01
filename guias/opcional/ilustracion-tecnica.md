@@ -1,5 +1,7 @@
 # Ilustración técnica: Blender, acabado con IA y auditoría visual
 
+[English](../../docs/en/guias/opcional/ilustracion-tecnica.md) · Español
+
 Procedimiento opcional para imágenes nuevas, complejas o auditorías en las que posición, contacto, articulaciones o mecanismos importen. No obliga a modelar en 3D casos sencillos ni a regenerar material aprobado. Aplica [AGENTS.md](../../AGENTS.md) y [selección de herramientas](../herramientas.md).
 
 ## Flujo estructural y visual

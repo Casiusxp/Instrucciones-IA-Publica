@@ -1,5 +1,7 @@
 # Revisión de arquitectura y diseño visual: Elephant-Goldfish y 21st.dev
 
+[English](../../docs/en/guias/opcional/arquitectura-diseno.md) · Español
+
 Procedimientos opcionales para fases donde el beneficio justifique herramientas adicionales. Complementan [el relevo multi-IA](../relevo.md) y [la selección de herramientas](../herramientas.md). No alteran el control de permisos, alcance, coste, CI y publicación de AGENTS.md.
 
 ## Elephant-Goldfish (EGM): revisión independiente de diseños
@@ -23,7 +25,7 @@ claude plugin install egm@egm
 Nueva sesión. Cuando exista una especificación, `/egm:egm-review ruta/al/diseno.md` permite una revisión por etapas; no continuar automáticamente sin que cada etapa adicional esté justificada y autorizada. En otros hosts, usar la [guía del repositorio](https://github.com/google/elephant-goldfish-model/blob/main/README.md) y verificar compatibilidad; no asumir que la interfaz web equivale a CLI.
 
 Prompt adaptable:
-> Revisa esta especificación de arquitectura contra el SHA indicado. Actúa como Goldfish: parte solo del documento y referencias autorizadas, no de la conversación previa. Señala primero bloqueantes con evidencia, invariantes, pruebas de aceptación y riesgos de coste. No modifiques código, no actives CI ni servicios y no amplíes alcance. Una revisión inicial; nuevas rondas solo por evidencia y aprobación.
+El [prompt de revisión de arquitectura en inglés](../../docs/en/guias/opcional/arquitectura-diseno.md#optional-activation) concentra el alcance, la evidencia y las prohibiciones.
 
 ## 21st.dev MCP: referencias y revisión de interfaz
 
@@ -47,7 +49,7 @@ Fuente oficial del plugin: [instrucciones de instalación](https://github.com/21
 Reiniciar o recargar, usar `/mcp` y autenticar solo en el sitio oficial mediante OAuth cuando el propietario lo haya permitido. Verificar el servidor conectado y límites de la cuenta; no registrar claves en Git. No instalar una segunda integración duplicada ni activar el CLI adicional sin necesidad. Si no puede confirmarse una opción gratuita, no utilizarla. Para otros clientes, consultar [21st.dev/mcp](https://21st.dev/mcp).
 
 Prompt adaptable:
-> Propón como máximo dos alternativas para [pantalla concreta], respetando el diseño y las dependencias actuales. Utiliza 21st.dev únicamente para buscar referencias/componentes gratuitos, cuando exista acceso autorizado; no generación facturable, publicación, transferencia de datos privados ni cambios de código. Indica fuente, licencia, dependencias, impacto responsive y accesibilidad. Espera la decisión del propietario antes de implementar.
+El [prompt en inglés para 21st.dev](../../docs/en/guias/opcional/arquitectura-diseno.md#optional-activation-for-21stdev) mantiene los límites de coste, permisos y decisión del propietario.
 
 ## Unslop: auditoría visual de una pantalla
 
@@ -68,7 +70,7 @@ claude plugin install unslop --marketplace heydamir/unslop --scope local
 Nueva sesión o `/reload-plugins`; invocar `/unslop` con el objetivo. Para Codex y Antigravity, copiar la carpeta de la skill de la revisión autorizada a `.agents/skills/unslop` del proyecto; en Codex también existe `$skill-installer` cuando el host lo soporta. No asumir que una interfaz web permita plugins CLI. Si no está instalada, aplicar el método de auditoría con las herramientas existentes, sin afirmar que se ejecutó Unslop.
 
 Prompt adaptable:
-> Audita visualmente [pantalla concreta] sin modificarla. Respeta el diseño y layout aprobados; señala problemas con evidencia, propone como máximo dos mejoras mínimas y explica su impacto responsive y accesibilidad. No cambies lógica ni datos, no instales dependencias, no actives generación externa ni gastes. Espera aprobación del propietario.
+El [prompt de auditoría visual en inglés](../../docs/en/guias/opcional/arquitectura-diseno.md#unslop-activation-authorization-only) conserva el diseño aprobado y exige aprobación antes de modificar.
 
 ## Criterio de aceptación de las herramientas
 

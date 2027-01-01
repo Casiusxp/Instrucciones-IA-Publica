@@ -1,10 +1,11 @@
-# Cola priorizada de trabajo
+<a id="cola-priorizada-de-trabajo"></a>
+# Prioritized work queue
 
-| ID | Prioridad | Tarea | Módulo / dependencia | Criterio de aceptación | Estado |
+| ID | Priority | Task | Module / dependency | Acceptance criterion | Status |
 |---|---|---|---|---|---|
-| T01 | P0/P1/P2 | [OBJETIVO CONCRETO] | [MÓDULO / ID PREVIO] | [RESULTADO OBSERVABLE] | Pendiente |
+| T01 | P0/P1/P2 | [SPECIFIC OBJECTIVE] | [MODULE / PRIOR ID] | [OBSERVABLE RESULT] | Pending |
 
-- P0: bloqueo o riesgo crítico. P1: necesaria para el objetivo aprobado.
-- P2: mejora recomendable, no bloqueante.
-- Una siguiente tarea en PROJECT_STATE.md. No iniciar automáticamente toda la cola.
-- Cerrar con enlace a PR/commit y pruebas reales. No duplicar lista en chats.
+- P0: blocker or critical risk. P1: required for the approved objective.
+- P2: recommended improvement, not blocking.
+- One next task in PROJECT_STATE.md. Do not start the entire queue automatically.
+- Close with a PR/commit link and real tests. Do not duplicate the list in chats.

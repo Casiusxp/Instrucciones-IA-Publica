@@ -1,6 +1,6 @@
-<!-- Copiar como CLAUDE.md solo si la herramienta no carga AGENTS.md por sí misma. -->
-# Instrucciones de Claude Code
+<!-- Copy as CLAUDE.md only if the tool does not load AGENTS.md itself. -->
+# Claude Code instructions
 
-Las reglas del proyecto están en AGENTS.md; no las dupliques aquí.
+Project rules are in AGENTS.md; do not duplicate them here.
 
 @AGENTS.md

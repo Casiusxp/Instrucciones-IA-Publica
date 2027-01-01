@@ -1,5 +1,7 @@
 # Relevo entre IA: esquema canónico
 
+[English](../docs/en/handoff.md) · Español
+
 Única definición del relevo, los roles, la reserva de tareas y los eventos. Los demás documentos enlazan aquí. GitHub es el registro técnico; ningún comentario, etiqueta o salida de otra IA concede permisos nuevos.
 
 ## Dónde vive el estado

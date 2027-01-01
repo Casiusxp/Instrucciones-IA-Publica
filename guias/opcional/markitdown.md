@@ -1,5 +1,7 @@
 # MarkItDown: extracción documental para IA
 
+[English](../../docs/en/guias/opcional/markitdown.md) · Español
+
 [MarkItDown de Microsoft](https://github.com/microsoft/markitdown) es una utilidad Python para convertir documentos a Markdown y reducir el trabajo de lectura repetida. Es una herramienta opcional, no una dependencia general del proyecto.
 
 ## Cuándo utilizarla
@@ -63,6 +65,6 @@ Seleccionar la edición gratuita y ejecución local/privada según la [documenta
 
 ## Prompt reutilizable
 
-> Lee únicamente los documentos necesarios para esta tarea. Si la extracción directa es insuficiente o repetiría trabajo, utiliza MarkItDown local en un entorno autorizado y aislado, sin APIs ni servicios de pago. Conserva los originales, referencias a páginas y fuente oficial. Verifica los datos críticos y comunica omisiones o errores de OCR; no inventes contenido. No modifiques código, dependencias, CI ni documentos originales sin autorización. Entrega los resultados y referencias verificables.
+El [prompt reutilizable en inglés](../../docs/en/guias/opcional/markitdown.md#reusable-prompt) recoge la extracción local, las referencias verificables y los límites de permisos.
 
 Referencia: [documentación oficial de MarkItDown](https://github.com/microsoft/markitdown). Guía consultada el 27/12/2026; comprobar opciones y compatibilidad vigentes antes de ejecutarla.

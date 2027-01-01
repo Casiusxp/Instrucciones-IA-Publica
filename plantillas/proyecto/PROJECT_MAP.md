@@ -1,23 +1,26 @@
-# Mapa de proyecto
+<a id="mapa-de-proyecto"></a>
+# Project map
 
-> Este mapa sirve para localizar código sin recorrer el repositorio. Completar rutas reales; no inventar archivos. No listar cada archivo.
+> Use this map to locate code without traversing the repository. Fill in actual paths; do not invent files. Do not list every file.
 
-| ID / módulo | Responsabilidad | Entrada o símbolo | Dependencias directas / datos | Pruebas relevantes |
+| ID / module | Responsibility | Entry point or symbol | Direct dependencies / data | Relevant tests |
 |---|---|---|---|---|
-| M01 | [FUNCIÓN] | [RUTA#SÍMBOLO] | [RUTAS / TABLAS] | [RUTA / JOB] |
-| M02 | [FUNCIÓN] | [RUTA#SÍMBOLO] | [RUTAS / TABLAS] | [RUTA / JOB] |
+| M01 | [FUNCTION] | [PATH#SYMBOL] | [PATHS / TABLES] | [PATH / JOB] |
+| M02 | [FUNCTION] | [PATH#SYMBOL] | [PATHS / TABLES] | [PATH / JOB] |
 
-## Puntos transversales
+<a id="puntos-transversales"></a>
+## Cross-cutting concerns
 
-- Arranque: [RUTA]
-- Configuración/build: [RUTA Y COMANDOS]
-- Autenticación/autorización: [RUTA]
-- Persistencia/migraciones: [RUTA Y ENTORNO, SIN SECRETOS]
-- UI responsive/diseño: [RUTA]
-- Validación/CI: [WORKFLOW, COMANDOS, POLÍTICA DE TEST]
-- Despliegue: [DOCUMENTACIÓN Y DESTINOS AUTORIZADOS]
+- Startup: [PATH]
+- Configuration/build: [PATH AND COMMANDS]
+- Authentication/authorization: [PATH]
+- Persistence/migrations: [PATH AND ENVIRONMENT, NO SECRETS]
+- Responsive UI/design: [PATH]
+- Validation/CI: [WORKFLOW, COMMANDS, TEST POLICY]
+- Deployment: [DOCUMENTATION AND AUTHORIZED DESTINATIONS]
 
-## Cómo localizar una tarea
-Usa ID del módulo + símbolo o ruta; mira PROJECT_STATE.md y TODO.md.
-Si el mapa no coincide con código, corrige el mapa tras comprobarlo.
-Actualiza únicamente entradas afectadas por el cambio.
+<a id="cómo-localizar-una-tarea"></a>
+## How to locate a task
+Use the module ID + symbol or path; see PROJECT_STATE.md and TODO.md.
+If the map diverges from code, correct it after checking.
+Update only entries affected by the change.

@@ -1,5 +1,7 @@
 # Edición fotográfica: preservar personas al cambiar el fondo
 
+[English](../../docs/en/guias/opcional/edicion-fotografica.md) · Español
+
 Procedimiento opcional cuando se solicita sustituir un fondo conservando la identidad, pose, expresión y proporciones de las personas. Aplicar [AGENTS.md](../../AGENTS.md) y [selección de herramientas](../herramientas.md). No enviar fotografías, datos personales ni archivos a terceros sin autorización específica; preferir procesamiento local autorizado, sin conexiones, instalaciones, descargas o gasto automáticos. Si la edición solicitada afecta a los sujetos, delimitarla por separado: este procedimiento no autoriza sus cambios.
 
 ## Herramientas, según disponibilidad y recursos

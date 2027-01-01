@@ -1,0 +1,20 @@
+# Technical illustration: Blender, AI finishing and visual audit
+
+> English translation of the [Spanish source](../../../../guias/opcional/ilustracion-tecnica.md) at commit `d52c01a4b15b3dcd4043b638b993db34a32936cb`.
+
+Optional procedure for new, complex images or audits where position, contact, joints or mechanisms matter. Does not require 3D modeling of simple cases or regeneration of approved material. Apply [AGENTS.md](../../AGENTS.md) and [tool selection (Spanish)](../../../../guias/herramientas.md).
+
+## Structural and visual workflow
+
+1. **Reference.** Identify the exact movement, object or machine, starting/ending positions, contact points, pivots, limits and acceptance criteria. Use reliable technical documentation and authorized visual references; record source, version and approved aesthetic reference. Do not assume a machine's behavior because it resembles another.
+2. **Blender scene.** Use an articulated mannequin with plausible proportions and simplified machine structure: axes, supports, grips, support surface, travel and contacts. Prepare two poses when illustrating a movement, with the same camera, focal length, framing, scale, perspective and fixed elements. Retain the editable file and transformations; do not use a generative image as the sole geometric reference.
+3. **Structural gate before AI.** Check both poses in 3D, with auxiliary views where occluded: joints/travel, intersections, foot/hand and machine support, grip orientation and consistency between poses. Compare against the actual source; if there are technical doubts, stop and resolve them before finishing. A simplified mannequin does not demonstrate exact anatomy, biomechanics or safety.
+4. **Rendering and controlled finishing.** Export reference RGB and, where useful, depth, normals or contour maps in a format compatible with the ControlNet model and its preprocessor in ComfyUI. Consult [Blender render passes](https://docs.blender.org/manual/en/latest/render/layers/passes.html) for the version used and [ControlNet examples](https://github.com/comfyanonymous/ComfyUI_examples/tree/master/controlnet). A depth/normal pass does not automatically match the model format: check scale, range, channel, orientation, resolution and alignment. Retain a conservative mask and protect contact points, silhouette, pivots and machine; limit finishing to visual anatomy, texture, lighting and approved style without changing geometry. If AI displaces a contact, changes travel or invents parts, reject the output and correct locally or return to the render.
+5. **Independent audit.** Compare the final image to both 3D poses and the technical source, reviewing contact, position, alignment, anatomy, machine, consistency between poses, framing and style. Record approval/correction required per image, localized evidence and reason; preserve already valid images. Do not certify safe use, actual execution or clinical precision merely because a render or visual audit exists.
+6. **Traceable delivery.** Retain editable sources, camera/pose parameters, render and maps used, software/model version, mask and relevant AI configuration, final result and each deliverable's hash in authorized storage. Share only what is authorized and necessary; licenses for the [Blender tool](https://www.blender.org/about/license/), resources/models and output are separate matters. Do not publish user files or data by applying this guide.
+
+## Pilot and adoption criterion
+
+A technical pilot rendered two primitive scenes with Blender 4.3.2 on CPU. ControlNet finishing, final image and anatomical or safety validation were not performed. This result demonstrates generation of structural references, not artistic result accuracy or savings.
+
+Compare time, resources, iterations and actual errors with the usual method (same task and criteria). Use 3D only if it adds value for complex geometry or verification; do not install software/models, activate external services, spend, merge or publish without authorization. Prefer existing free tools and do not promise unmeasured savings.
