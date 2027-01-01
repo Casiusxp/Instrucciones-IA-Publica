@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">EAIW — Efficient AI Workflows</title>
+  <desc id="desc">Deep navy social cover with cyan workflow network and white project name.</desc>
+  <rect width="1280" height="640" fill="#0B1830"/>
+  <rect x="22" y="22" width="1236" height="596" rx="26" fill="none" stroke="#416789" stroke-width="4"/>
+  <rect x="74" y="74" width="9" height="492" rx="4" fill="#67E8F9"/>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <text x="116" y="162" fill="#67E8F9" font-size="54" font-weight="700" letter-spacing="4">EAIW</text>
+    <text x="111" y="298" fill="#F1F5F9" font-size="92" font-weight="700">Efficient AI</text>
+    <text x="111" y="403" fill="#F1F5F9" font-size="92" font-weight="700">Workflows</text>
+    <text x="116" y="492" fill="#B5CCE0" font-size="34">Purposeful coordination.</text>
+    <text x="116" y="538" fill="#B5CCE0" font-size="34">Verified delivery.</text>
+  </g>
+  <g transform="translate(-10 150) scale(1)">
+    <g fill="none" stroke="#355577" stroke-width="2">
+      <path d="M845 48H1142M845 109H1142M845 170H1142M845 231H1142M845 292H1142"/>
+      <path d="M845 48V292M906 48V292M967 48V292M1028 48V292M1089 48V292M1142 48V292"/>
+    </g>
+    <g stroke="#67E8F9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M846 170H906L967 109H1028L1090 170H1141"/>
+      <path d="M906 170L967 231H1028L1090 170" opacity=".8"/>
+      <path d="M967 109V231" opacity=".45"/>
+    </g>
+    <g fill="#0B1830" stroke="#67E8F9" stroke-width="5">
+      <circle cx="846" cy="170" r="13"/><circle cx="906" cy="170" r="13"/>
+      <rect x="950" y="92" width="34" height="34" rx="7"/><rect x="1011" y="214" width="34" height="34" rx="7"/>
+      <circle cx="967" cy="231" r="13"/><circle cx="1028" cy="109" r="13"/>
+      <circle cx="1090" cy="170" r="17" fill="#67E8F9"/><circle cx="1141" cy="170" r="13"/>
+    </g>
+  </g>
+</svg>

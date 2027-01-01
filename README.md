@@ -1,10 +1,12 @@
 # Efficient AI Workflows
 
+![EAIW — Efficient AI Workflows: purposeful coordination, verified delivery](assets/eaiw-banner.svg)
+
 [English](#efficient-ai-workflows) · [Español](#instrucciones-ia)
 
 **Make AI-assisted projects more efficient without compromising quality or safety.** A reusable library of instructions, procedures, prompts and templates for coordinating coding agents and other AI assistants across projects. The goal is to maximize quality while minimizing unnecessary token, quota, time and compute consumption—not to skip essential verification.
 
-Works as a provider-neutral playbook for tools such as Claude Code, Codex and GitHub Copilot. The detailed guides and templates are currently written in Spanish; this README offers both English and Spanish navigation.
+Works as a provider-neutral playbook for tools such as Claude Code, Codex and GitHub Copilot. The canonical guides and templates are in Spanish. The essential rules, efficiency guide and handoff procedure now have English translations; this README offers navigation in both languages.
 
 ## Start here
 
@@ -14,15 +16,51 @@ If your project already has instructions, ask your agent to apply its local AGEN
 
 Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template.md) into a project so it can work without access to this library. When a procedure is needed, provide only the relevant section. A link does not grant permissions.
 
+**New here?** Read the [five-minute fictional walkthrough](docs/en/quickstart-example.md) or start with the English [essential rules](docs/en/AGENTS.md), [efficiency guide](docs/en/efficiency.md) and [handoff procedure](docs/en/handoff.md). The Spanish source remains canonical.
+
+## The workflow
+
+![Five stages: Plan, Implement, Audit, Validate, Handoff](assets/eaiw-workflow.svg)
+
+**Plan → Implement → Audit → Validate → Handoff.** Use the relevant stage only; independent audit, verified evidence and the owner's authorization remain separate requirements. No workflow step grants permission to merge, publish, spend or trigger CI.
+
 ## What is included
+
+### Start and resume
 
 | Need | Read only |
 |---|---|
 | Core operating rules and project start | [AGENTS.md](AGENTS.md) |
 | Reduce token waste and recover context | [Efficiency strategy](guias/eficiencia.md) |
+| Start, resume or switch AI assistants; general tasks | [General prompts](prompts/general.md) |
+| Manual Claude Code skills | [Claude skills template](plantillas/claude-skills/README.md) |
+| Configure Copilot or Claude Code | [Copilot](plantillas/adaptadores/copilot-instructions.md) · [CLAUDE.md](plantillas/adaptadores/CLAUDE.template.md) |
+| New project instructions | [Project AGENTS.md](plantillas/proyecto/AGENTS.template.md) |
+| Current state and next task | [PROJECT_STATE.md](plantillas/proyecto/PROJECT_STATE.md) |
+| File map and entry points | [PROJECT_MAP.md](plantillas/proyecto/PROJECT_MAP.md) |
+
+### Plan and coordinate
+
+| Need | Read only |
+|---|---|
 | Structure projects, handoffs and AI coordination | [Handoff procedure](guias/relevo.md) |
 | Reduce manual intervention and automate stages | [Automation](guias/opcional/automatizacion.md) |
+| Phased roadmap and versioned diagram | [ROADMAP.md](plantillas/proyecto/ROADMAP.md) |
+| Daily roadmap and GitHub Projects review | [roadmap-diario skill](plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md) |
+| Task queue and decisions | [TODO.md](plantillas/proyecto/TODO.md) · [DECISIONS.md](plantillas/proyecto/DECISIONS.md) |
+
+### Build, audit and deliver
+
+| Need | Read only |
+|---|---|
 | Development, debugging, tests, security and CI | [Quality and verification](guias/verificacion.md) |
+| Implement, fix, audit and re-audit | [Engineering prompts](prompts/ingenieria.md) |
+| Validate, integrate, deploy and resolve conflicts | [Delivery prompts](prompts/entrega.md) |
+
+### Choose specialist tools
+
+| Need | Read only |
+|---|---|
 | Tool selection and code reduction | [Tools](guias/herramientas.md) |
 | Architectural decisions and visual design | [Architecture and design](guias/opcional/arquitectura-diseno.md) |
 | Android or hybrid app UI | [Android design: Frontend Design, Android Skills and Stitch](guias/opcional/diseno-android.md) |
@@ -30,17 +68,6 @@ Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template
 | Photo editing, preserve people | [Background-only editing](guias/opcional/edicion-fotografica.md) |
 | Web research, external credits and document extraction | [Web search optimization](guias/consultas-web.md) |
 | Extract PDF, Word, Excel and HTML | [MarkItDown and Stirling PDF](guias/opcional/markitdown.md) |
-| Start, resume or switch AI assistants; general tasks | [General prompts](prompts/general.md) |
-| Implement, fix, audit and re-audit | [Engineering prompts](prompts/ingenieria.md) |
-| Validate, integrate, deploy and resolve conflicts | [Delivery prompts](prompts/entrega.md) |
-| Manual Claude Code skills | [Claude skills template](plantillas/claude-skills/README.md) |
-| Configure Copilot or Claude Code | [Copilot](plantillas/adaptadores/copilot-instructions.md) · [CLAUDE.md](plantillas/adaptadores/CLAUDE.template.md) |
-| New project instructions | [Project AGENTS.md](plantillas/proyecto/AGENTS.template.md) |
-| Current state and next task | [PROJECT_STATE.md](plantillas/proyecto/PROJECT_STATE.md) |
-| Phased roadmap and versioned diagram | [ROADMAP.md](plantillas/proyecto/ROADMAP.md) |
-| Daily roadmap and GitHub Projects review | [roadmap-diario skill](plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md) |
-| File map and entry points | [PROJECT_MAP.md](plantillas/proyecto/PROJECT_MAP.md) |
-| Task queue and decisions | [TODO.md](plantillas/proyecto/TODO.md) · [DECISIONS.md](plantillas/proyecto/DECISIONS.md) |
 
 ## Use it in your project
 
@@ -81,15 +108,49 @@ En un proyecto que ya tiene reglas basta pedir «Aplica el AGENTS.md local» y d
 
 La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se copia al proyecto para trabajar incluso sin acceso a esta biblioteca pública. Si hace falta un procedimiento, facilita solo ese bloque. Un enlace no concede permisos.
 
+**¿Es tu primera vez?** Sigue el [ejemplo ficticio de cinco minutos](docs/quickstart-example.md) para ver cómo se coordinan dos IA sin duplicar trabajo. Las [guías esenciales en inglés](docs/en/AGENTS.md) complementan las fuentes canónicas en español.
+
+## Flujo de trabajo
+
+**Planificar → Implementar → Auditar → Validar → Relevar.** Usa solo la etapa pertinente. Auditoría independiente, evidencia verificada y autorización del propietario son requisitos distintos; ninguna etapa permite fusionar, publicar, gastar o activar CI por sí sola. [Diagrama del flujo](#the-workflow).
+
 ## Índice de consulta selectiva
+
+### Arrancar y retomar
 
 | Necesidad | Abrir solo |
 |---|---|
 | Instrucciones permanentes y arranque | [AGENTS.md](AGENTS.md) |
 | Cómo reducir consumo y recuperar contexto | [Estrategia de eficiencia](guias/eficiencia.md) |
+| Crear proyecto, continuar o cambiar de IA; tareas generales, documentos o recurrentes | [Prompts generales](prompts/general.md) |
+| Skills manuales de Claude Code | [Plantilla Claude](plantillas/claude-skills/README.md) |
+| Instalar instrucciones en Copilot o Claude Code | [Copilot](plantillas/adaptadores/copilot-instructions.md) · [CLAUDE.md](plantillas/adaptadores/CLAUDE.template.md) |
+| Instrucciones de un proyecto nuevo | [AGENTS.md de proyecto](plantillas/proyecto/AGENTS.template.md) |
+| Estado y siguiente tarea | [PROJECT_STATE.md](plantillas/proyecto/PROJECT_STATE.md) |
+| Mapa de archivos y puntos de entrada | [PROJECT_MAP.md](plantillas/proyecto/PROJECT_MAP.md) |
+
+### Planificar y coordinar
+
+| Necesidad | Abrir solo |
+|---|---|
 | Estructurar el proyecto, entregar, reservar y repartir tareas entre IA | [Esquema de relevo](guias/relevo.md) |
 | Reducir intervención y automatizar etapas | [Automatización](guias/opcional/automatizacion.md) |
+| Hoja de ruta por fases y diagrama versionado | [ROADMAP.md](plantillas/proyecto/ROADMAP.md) |
+| Revisión diaria conjunta roadmap y GitHub Projects | [Skill roadmap-diario](plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md) |
+| Cola de tareas y decisiones | [TODO.md](plantillas/proyecto/TODO.md) · [DECISIONS.md](plantillas/proyecto/DECISIONS.md) |
+
+### Desarrollar, auditar y entregar
+
+| Necesidad | Abrir solo |
+|---|---|
 | Desarrollo, depuración, tests, seguridad y CI | [Calidad y verificación](guias/verificacion.md) |
+| Implementar, corregir, auditar, reauditar | [Prompts de ingeniería](prompts/ingenieria.md) |
+| Validar, integrar, desplegar, cerrar o resolver conflictos | [Prompts de entrega](prompts/entrega.md) |
+
+### Elegir herramientas específicas
+
+| Necesidad | Abrir solo |
+|---|---|
 | Ajustes, elección de herramientas y reducir código | [Herramientas](guias/herramientas.md) |
 | Revisar decisiones arquitectónicas complejas y preparar una fase gráfica | [Elephant-Goldfish, 21st.dev y Unslop](guias/opcional/arquitectura-diseno.md) |
 | Diseñar o revisar una interfaz Android | [Diseño Android: Frontend Design, Android Skills y Stitch](guias/opcional/diseno-android.md) |
@@ -97,17 +158,6 @@ La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se co
 | Edición fotográfica sin alterar personas | [Máscara y cambio de fondo](guias/opcional/edicion-fotografica.md) |
 | Consultas web, créditos externos, plugins y extracción documental | [Optimización de consultas web](guias/consultas-web.md) |
 | Extraer PDF, Word, Excel y HTML para análisis por IA | [MarkItDown y Stirling PDF](guias/opcional/markitdown.md) |
-| Crear proyecto, continuar o cambiar de IA; tareas generales, documentos o recurrentes | [Prompts generales](prompts/general.md) |
-| Implementar, corregir, auditar, reauditar | [Prompts de ingeniería](prompts/ingenieria.md) |
-| Validar, integrar, desplegar, cerrar o resolver conflictos | [Prompts de entrega](prompts/entrega.md) |
-| Skills manuales de Claude Code | [Plantilla Claude](plantillas/claude-skills/README.md) |
-| Instalar instrucciones en Copilot o Claude Code | [Copilot](plantillas/adaptadores/copilot-instructions.md) · [CLAUDE.md](plantillas/adaptadores/CLAUDE.template.md) |
-| Instrucciones de un proyecto nuevo | [AGENTS.md de proyecto](plantillas/proyecto/AGENTS.template.md) |
-| Estado y siguiente tarea | [PROJECT_STATE.md](plantillas/proyecto/PROJECT_STATE.md) |
-| Hoja de ruta por fases y diagrama versionado | [ROADMAP.md](plantillas/proyecto/ROADMAP.md) |
-| Revisión diaria conjunta roadmap y GitHub Projects | [Skill roadmap-diario](plantillas/claude-skills/.claude/skills/roadmap-diario/SKILL.md) |
-| Mapa de archivos y puntos de entrada | [PROJECT_MAP.md](plantillas/proyecto/PROJECT_MAP.md) |
-| Cola de tareas y decisiones | [TODO.md](plantillas/proyecto/TODO.md) · [DECISIONS.md](plantillas/proyecto/DECISIONS.md) |
 
 ## Cómo integrarlo en cada proyecto
 

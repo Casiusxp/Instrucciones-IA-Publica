@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="176" viewBox="0 0 1120 176" role="img" aria-labelledby="title desc">
+  <title id="title">EAIW workflow</title>
+  <desc id="desc">Five stages in sequence: Plan, Implement, Audit, Validate, Handoff. Approval and verification remain separate requirements.</desc>
+  <rect x="2" y="2" width="1116" height="172" rx="18" fill="#0B1830" stroke="#416789" stroke-width="4"/>
+  <g stroke="#67E8F9" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M204 88h28m-9 -9 9 9-9 9"/>
+    <path d="M424 88h28m-9 -9 9 9-9 9"/>
+    <path d="M644 88h28m-9 -9 9 9-9 9"/>
+    <path d="M864 88h28m-9 -9 9 9-9 9"/>
+  </g>
+  <g font-family="system-ui, DejaVu Sans, sans-serif" text-anchor="middle">
+    <rect x="22" y="29" width="182" height="118" rx="14" fill="#142D4E" stroke="#5680A1" stroke-width="2"/>
+    <text x="113" y="71" fill="#67E8F9" font-size="25" font-weight="700">01</text>
+    <text x="113" y="115" fill="#F1F5F9" font-size="29" font-weight="700">Plan</text>
+    <rect x="242" y="29" width="182" height="118" rx="14" fill="#142D4E" stroke="#5680A1" stroke-width="2"/>
+    <text x="333" y="71" fill="#67E8F9" font-size="25" font-weight="700">02</text>
+    <text x="333" y="115" fill="#F1F5F9" font-size="26" font-weight="700">Implement</text>
+    <rect x="462" y="29" width="182" height="118" rx="14" fill="#142D4E" stroke="#5680A1" stroke-width="2"/>
+    <text x="553" y="71" fill="#67E8F9" font-size="25" font-weight="700">03</text>
+    <text x="553" y="115" fill="#F1F5F9" font-size="29" font-weight="700">Audit</text>
+    <rect x="682" y="29" width="182" height="118" rx="14" fill="#142D4E" stroke="#5680A1" stroke-width="2"/>
+    <text x="773" y="71" fill="#67E8F9" font-size="25" font-weight="700">04</text>
+    <text x="773" y="115" fill="#F1F5F9" font-size="29" font-weight="700">Validate</text>
+    <rect x="902" y="29" width="182" height="118" rx="14" fill="#142D4E" stroke="#5680A1" stroke-width="2"/>
+    <text x="993" y="71" fill="#67E8F9" font-size="25" font-weight="700">05</text>
+    <text x="993" y="115" fill="#F1F5F9" font-size="29" font-weight="700">Handoff</text>
+  </g>
+</svg>
