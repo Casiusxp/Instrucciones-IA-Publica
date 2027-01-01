@@ -75,3 +75,7 @@ Adaptable prompt:
 ## Tool acceptance criteria
 
 Document measured usefulness, not just installation: EGM must detect risks not covered by usual review at reasonable quota usage; 21st.dev must provide usable visual options with fewer changes and no spending. Unslop must improve a specific screen without breaking its identity, accessibility or flows. If a tool provides no value, continue with Muse or the current design process. Disable or do not activate superfluous plugins. Consulted 27/12/2026; check current versions, permissions and costs before each pilot. This guide does not configure or install services.
+
+## Optional DESIGN.md references
+
+[Awesome DESIGN.md and portable template](../../../../docs/design-reference.md): optional reference for documenting an original design, without copying branding/assets, using Pro or replacing an approved design. Complements Frontend Design, Android Skills and Stitch; no installation or cost required.
