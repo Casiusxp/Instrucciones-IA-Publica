@@ -77,10 +77,7 @@ Without explicit owner authorization, do not merge, publish, spend, or trigger o
 
 ~~~text
 Requires a self-contained local AGENTS.md; if missing, stop and apply P01 first.
-Consult only the current state and new handoffs. If a decision is needed, present
-options; if an authorized stage is pending, prepare the next assignment.
-Do not repeat reports or tests.
-Coordination does not grant authorization: do not merge, publish or spend.
+Consult only current state and new handoffs. Before asking the owner about an important unresolved technical decision or material blocker, use the decision council (EAIW docs/decision-council.md); skip routine or already settled decisions. Continue authorized green and equivalent yellow work only under P25 and all applicable gates; ask only for outstanding new decisions and required approvals. Emergency containment/notification must not wait. Coordinate the next eligible assignment; do not repeat reports/tests or block unrelated authorized work. Coordination grants no permission; never bypass merge, publication, spending or platform authorization.
 ~~~
 
 <a id="p19-validación-funcional-antes-de-declarar-estable"></a>
