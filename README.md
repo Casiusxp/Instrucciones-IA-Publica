@@ -6,7 +6,7 @@
 
 **Make AI-assisted projects more efficient without compromising quality or safety.** A reusable library of instructions, procedures, prompts and templates for coordinating coding agents and other AI assistants across projects. The goal is to maximize quality while minimizing unnecessary token, quota, time and compute consumption—not to skip essential verification.
 
-Works as a provider-neutral playbook for tools such as Claude Code, Codex and GitHub Copilot. The detailed guides and templates are currently written in Spanish; this README offers both English and Spanish navigation.
+Works as a provider-neutral playbook for tools such as Claude Code, Codex and GitHub Copilot. The canonical guides and templates are in Spanish. The essential rules, efficiency guide and handoff procedure now have English translations; this README offers navigation in both languages.
 
 ## Start here
 
@@ -15,6 +15,8 @@ If your project already has instructions, ask your agent to apply its local AGEN
 > Read https://github.com/Casiusxp/efficient-ai-workflows at commit [FULL SHA]. Read only AGENTS.md and the index section relevant to this task. Apply these instructions in [REPOSITORY/PROJECT]. Recover the current state from the project rather than reconstructing context from previous chats. Task: [SPECIFIC GOAL]. Do not extend the scope or incur costs without authorization.
 
 Copy the [self-contained AGENTS.md template](plantillas/proyecto/AGENTS.template.md) into a project so it can work without access to this library. When a procedure is needed, provide only the relevant section. A link does not grant permissions.
+
+**New here?** Read the [five-minute fictional walkthrough](docs/en/quickstart-example.md) or start with the English [essential rules](docs/en/AGENTS.md), [efficiency guide](docs/en/efficiency.md) and [handoff procedure](docs/en/handoff.md). The Spanish source remains canonical.
 
 ## The workflow
 
@@ -105,6 +107,8 @@ En un proyecto que ya tiene reglas basta pedir «Aplica el AGENTS.md local» y d
 > Consulta https://github.com/Casiusxp/efficient-ai-workflows en el commit [SHA COMPLETO]. Lee únicamente AGENTS.md y el apartado del índice que corresponda a mi tarea. Aplica estas instrucciones en [REPOSITORIO/PROYECTO]. Recupera el estado actual allí; no reconstruyas el contexto desde chats anteriores. Tarea: [OBJETIVO CONCRETO]. No amplíes alcance ni generes gastos sin autorización.
 
 La [plantilla autónoma AGENTS.md](plantillas/proyecto/AGENTS.template.md) se copia al proyecto para trabajar incluso sin acceso a esta biblioteca pública. Si hace falta un procedimiento, facilita solo ese bloque. Un enlace no concede permisos.
+
+**¿Es tu primera vez?** Sigue el [ejemplo ficticio de cinco minutos](docs/quickstart-example.md) para ver cómo se coordinan dos IA sin duplicar trabajo. Las [guías esenciales en inglés](docs/en/AGENTS.md) complementan las fuentes canónicas en español.
 
 ## Flujo de trabajo
 
