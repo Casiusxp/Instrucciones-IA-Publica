@@ -13,6 +13,8 @@ Ahorro eficiente = eliminar trabajo redundante, no eliminar evidencia. Una prueb
 
 - Para proyectos que adoptan el [relevo multi-IA](relevo.md), validar la candidata antes de fusionar. Conservar evidencia del SHA o árbol probado; una fusión que lo cambie requiere una nueva comprobación pertinente. Activar CI únicamente bajo autorización y sin gasto adicional.
 
+- **Evidencia de coste adicional cero para una nueva ejecución autorizada:** se puede reutilizar la verificación registrada del mismo día local de un límite duro que impida el gasto adicional en el proveedor, junto con una estimación conservadora de cuota incluida suficiente basada en uso real (incluidas las ejecuciones intermedias y pendientes), mientras no cambien plan, precios, presupuesto o configuración ni haya evidencia contraria. Se registra fecha/hora y zona horaria, servicio/alcance y fuente sin detalles de cuenta ni secretos. La evidencia se renueva antes de la siguiente ejecución si cambia el día local, existe un cambio material, se aproxima el límite de cuota o hay incertidumbre relevante; no se exige consultar periódicamente ni abrir el navegador por cada ejecución. Si no puede acreditarse el coste adicional cero, la acción potencialmente facturable queda bloqueada y se informa. Esto no autoriza CI, gasto, fusión ni publicación.
+
 ## 2. Pruebas que sí valen
 
 - Las pruebas deben importar la lógica real o ejecutar el punto de entrada utilizado por el usuario; no duplicar la lógica en el archivo de pruebas.

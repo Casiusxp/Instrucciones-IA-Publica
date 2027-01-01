@@ -12,6 +12,8 @@ Efficient savings mean removing redundant work, not removing evidence. A green t
 - On failure, identify the cause and repeat only necessary tests. Apply the AGENTS.md retry limit.
 - For projects adopting [multi-AI handoff](../handoff.md), validate the candidate before merging. Preserve evidence of the tested SHA or tree; a merge that changes it requires a new relevant check. Enable CI only when authorized and at no additional cost.
 
+- **Zero-extra-cost evidence for a new authorized execution:** Reuse the same local day's recorded verification of a provider-enforced hard cap blocking additional spend, together with a conservative estimate of sufficient included quota based on actual usage (including intervening and pending runs), only while the plan, prices, budget and configuration are unchanged and there is no contrary evidence. Record the date/time and time zone, applicable service/scope and evidence source without account details or secrets. Before the next execution, refresh on a new local day, any material change, proximity to the quota limit or material uncertainty; do not routinely poll or reopen the browser for every run. If zero extra cost cannot be established, stop the potentially chargeable action and report the blocker. This does not authorize CI, spending, merging or publication.
+
 ## 2. Tests that count
 
 - Tests must import real logic or execute the entry point used by the user; do not duplicate logic in the test file.
